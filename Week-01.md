@@ -1,8 +1,8 @@
 
 
 ###### Tools:
-[Github Student Developer Pack](https://education.github.com/pack)
-[Markdown Syntax Editor](http://stackedit.io/)
+* [Github Student Developer Pack](https://education.github.com/pack)
+* [Markdown Syntax Editor](http://stackedit.io/)
 ###### Resources:
 
 * Allison Parish Notes:
