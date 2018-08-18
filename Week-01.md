@@ -1,5 +1,3 @@
-
-
 ###### Tools:
 * [Github Student Developer Pack](https://education.github.com/pack)
 * [Markdown Syntax Editor](http://stackedit.io/)
