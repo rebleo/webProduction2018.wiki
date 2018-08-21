@@ -15,7 +15,16 @@ and also [JavaScript and JQuery](https://www.amazon.com/JavaScript-JQuery-Intera
   * [HTML](http://hypertext.decontextualize.com/elementary/)
 
 ###### Assignment:
+* Create a CMS website using Wordpress, Tumblr, SquareSpace, Wix or Drupal + email me the URL.
+* Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph}(http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
+* [Sharing]: Write a blog entry reflecting on Ways of Seeing, Understanding a Photograph or both. 
+Code:
 
 
-
-###### Works:
+###### Homework:
+*
+*
+*
+*
+*
+*
