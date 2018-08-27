@@ -1,3 +1,5 @@
+##### Week One - August 29th
+* Create/Sign into [F&M](https://fm.hunter.cuny.edu/resources/support/accessing-your-undergraduate-home-directory/) + [Github](https://education.github.com/pack)
 ###### Assignment:
 * Create a CMS website using Wordpress, Tumblr, SquareSpace, Wix or Drupal + email me the URL.
 * Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
