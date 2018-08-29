@@ -1,7 +1,7 @@
 ##### Week One - August 29th
-* Create/Sign into [F&M](https://fm.hunter.cuny.edu/resources/support/accessing-your-undergraduate-home-directory/) + [Github](https://education.github.com/pack)
+* Create/Sign into [F&M](https://fm.hunter.cuny.edu/resources/support/accessing-your-undergraduate-home-directory/) 
 * Directory + File Path Structure + SFTPing an index.html file to your server
-* Markdown + Contributing to the Wiki
+* Create/Sign into [Github](https://education.github.com/pack): Markdown + Contributing to this Wiki
 
 ###### Assignment:
 * Create a CMS website using [Wordpress](https://wordpress.com/) or [Medium](https://medium.com/) + post the URL to the main [page of the wiki](https://github.com/rebleo/webProduction2018/wiki)
