@@ -4,7 +4,7 @@
 * Create a CMS website using Wordpress, Tumblr, SquareSpace, Wix or Drupal + post the URL to the main [page of the wiki](https://github.com/rebleo/webProduction2018/wiki)
 * Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
 * [Sharing](https://github.com/rebleo/webProduction2018/wiki/Week-01#homework): Write a blog entry reflecting on Ways of Seeing, Understanding a Photograph or both. Post a direct link in the HW section below.  
-* Viewing: [HTML Essential Training](https://github.com/rebleo/webProduction2018/wiki)
+* Viewing: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
   1. Introducing HTML
   2. Basic Page Structure
   3. Formatting Page Content
