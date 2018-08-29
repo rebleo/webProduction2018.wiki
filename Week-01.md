@@ -1,6 +1,8 @@
 ##### Week One - August 29th
 * Create/Sign into [F&M](https://fm.hunter.cuny.edu/resources/support/accessing-your-undergraduate-home-directory/) + [Github](https://education.github.com/pack)
-# Directory + File Path Structure + SFTPing an index.html file to your server
+* Directory + File Path Structure + SFTPing an index.html file to your server
+* Markdown + Contributing to the Wiki
+
 ###### Assignment:
 * Create a CMS website using [Wordpress](https://wordpress.com/) or [Medium](https://medium.com/) + post the URL to the main [page of the wiki](https://github.com/rebleo/webProduction2018/wiki)
 * Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
