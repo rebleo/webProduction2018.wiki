@@ -11,7 +11,7 @@
   1. Introducing HTML
   2. Basic Page Structure
   3. Formatting Page Content
-* Code Exercise: Download the sample code - change the image + HTML properties to create a landing page that somehow relates to your recent work or create a self portrait.
+* Code Exercise: Download the sample code - change the image + HTML properties to create an HTML page that somehow relates to your recent work or create a self portrait. 
 
 ###### Tools:
 * [Github Student Developer Pack](https://education.github.com/pack)
