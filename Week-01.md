@@ -20,11 +20,11 @@
 * [Markdown Syntax Editor](http://stackedit.io/)
 ###### Resources:
 * Online Reading:
-  * [Intro to HTML](https://www.youtube.com/watch?list=UUhPA69br3dxEukfnrr1s0-w&v=KuLYc6aT9ZU)
   * [W3 Schools - HTML](https://www.w3schools.com/html/default.asp)
   * [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/) +  [HTML](http://hypertext.decontextualize.com/elementary/) - Allison Parrish
   * [Learn HTML + CSS](http://www.htmlandcssbook.com/) - John Duckett
-* Online Watching:  
+* Online Watching: 
+  * [Intro to HTML](https://www.youtube.com/watch?list=UUhPA69br3dxEukfnrr1s0-w&v=KuLYc6aT9ZU) 
   * [GitHub for Poets](https://www.youtube.com/watch?v=bFVtrlyH-kc&feature=youtu.be), [Complete P5.js Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) + [Intro 2 HTML + CSS  Videos 8.1 - 8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Dan Shiffman
 
   
