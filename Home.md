@@ -1,4 +1,6 @@
-#### Welcome to Web Production 1 Wiki ‼️
+#### Welcome to Web Production 1 Wiki
+[Class Website](https://github.com/rebleo/webProduction2018)
+
 ##### Student Blogs:
 * Sarah
 
