@@ -8,9 +8,7 @@
   1. Introducing HTML
   2. Basic Page Structure
   3. Formatting Page Content
-* Code Exercise: 
-
-Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/) and get the sample code running via a python server in your browser. Change the image + HTML properties to create a landing page that somehow relates to your recent work or create a self portrait.
+* Code Exercise: Download the sample code - change the image + HTML properties to create a landing page that somehow relates to your recent work or create a self portrait.
 
 
 ###### Homework:
