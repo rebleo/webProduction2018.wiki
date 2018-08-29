@@ -15,12 +15,37 @@
 
 
 ###### Homework:
-*
-*
-*
-*
-*
-*
+* Sarah
+
+* Naomi
+
+* Aaron
+
+* Monet Alexandria
+
+* Jon
+
+* Judy
+
+* Markus
+
+* Tabata
+
+* Irving
+
+* Matteo
+
+* Suhyeon
+
+* Amisha
+
+* Jose Eros
+
+* Jonathan
+
+* James
+
+* Jackson
 
 ###### Tools:
 * [Github Student Developer Pack](https://education.github.com/pack)
