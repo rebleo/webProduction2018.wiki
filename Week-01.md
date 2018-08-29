@@ -20,6 +20,7 @@
 * [Markdown Syntax Editor](http://stackedit.io/)
 ###### Resources:
 * Online Reading:
+  * [Intro to HTML](https://www.youtube.com/watch?list=UUhPA69br3dxEukfnrr1s0-w&v=KuLYc6aT9ZU)
   * [W3 Schools - HTML](https://www.w3schools.com/html/default.asp)
   * [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/) +  [HTML](http://hypertext.decontextualize.com/elementary/) - Allison Parrish
   * [Learn HTML + CSS](http://www.htmlandcssbook.com/) - John Duckett
