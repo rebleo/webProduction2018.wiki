@@ -1,10 +1,16 @@
 ##### Week One - August 29th
 * Create/Sign into [F&M](https://fm.hunter.cuny.edu/resources/support/accessing-your-undergraduate-home-directory/) + [Github](https://education.github.com/pack)
 ###### Assignment:
-* Create a CMS website using Wordpress, Tumblr, SquareSpace, Wix or Drupal + email me the URL.
+* Create a CMS website using Wordpress, Tumblr, SquareSpace, Wix or Drupal + post the URL to the main [page of the wiki](https://github.com/rebleo/webProduction2018/wiki)
 * Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
 * [Sharing](https://github.com/rebleo/webProduction2018/wiki/Week-01#homework): Write a blog entry reflecting on Ways of Seeing, Understanding a Photograph or both. Post a direct link in the HW section below.  
-* Code Exercise: Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/) and get the sample code running via a python server in your browser. Change the image + HTML properties to create a landing page that somehow relates to your recent work or create a self portrait.
+* Viewing: [HTML Essential Training](https://github.com/rebleo/webProduction2018/wiki)
+  1. Introducing HTML
+  2. Basic Page Structure
+  3. Formatting Page Content
+* Code Exercise: 
+
+Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/) and get the sample code running via a python server in your browser. Change the image + HTML properties to create a landing page that somehow relates to your recent work or create a self portrait.
 
 
 ###### Homework:
