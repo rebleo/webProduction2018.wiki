@@ -16,7 +16,7 @@
 
 * Markus
 
-* Tabata
+* Tabata - [Wordpress Blog](https://tabsmm543279126.wordpress.com/)
 
 * Irving
 
