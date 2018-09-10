@@ -8,7 +8,7 @@
 
 * Aaron
 
-* Monet Alexandria
+* Monet Alexandria - [Wordpress Blog](https://monetmedp28500.wordpress.com/)
 
 * Jon
 
