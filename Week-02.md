@@ -1,4 +1,11 @@
-
+#### Week 2 - Wednesday September 12
+* Web Dev Work Flow: Assets + Directories
+* Running a Local Server
+* The Browser as Creative Tool
+* Living Coding, File Path + Local Server Exercise:
+  * HTML Architecture
+  * HTML Elements/Tags
+  * HTML + Images
 
 ###### Tools:
 
