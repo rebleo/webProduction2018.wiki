@@ -18,9 +18,8 @@
 * Wired - [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
 * Josh Buchea - [HTML HEAD](https://github.com/joshbuchea/HEAD)
 
-
 ###### Assignment:
-* Create a webpage that relates to your recent creative work. This can be a portfolio or perhaps an artwork, or interactive media experience. Using your past knowledge of Web Dev, make it as robust and sophisticated as you can. 
+* Using the Terminal, Sublime + Chrome workflow - create a webpage that relates to your recent creative work. This can be a portfolio or perhaps an artwork, or interactive media experience. Using your past knowledge of Web Dev, make it as robust and sophisticated as you can. 
 * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vanneaver Bush
 * Read: [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners-Lee
 * [Share](https://github.com/rebleo/webProduction2018/wiki/Week-02#student-works): On your blog - write 1 - 3 paragraphs in response to the readings. Post a link to the wiki below.
