@@ -10,8 +10,13 @@
 ###### Tools:
 
 ###### Resources:
+* MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * [MDN - Media Elements w/ HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 * [W3 Schools - HTML](https://www.w3schools.com/html/default.asp)
+* W3 Schools - [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
+* W3 Schools - [Color + HTML](https://www.w3schools.com/html/html_colors.asp)
+* Wired - [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
+* Josh Buchea - [HTML HEAD](https://github.com/joshbuchea/HEAD)
 
 
 ###### Assignment:
