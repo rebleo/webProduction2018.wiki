@@ -6,7 +6,7 @@
 *
 
 ###### Tools:
-- [<video> + <audio>](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+- [video + audio tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
 ###### Resources:
 * MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
