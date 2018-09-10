@@ -32,7 +32,8 @@
 
 * Aaron
 
-* Monet Alexandria
+* Monet - [Blog Entry](https://monetmedp28500.wordpress.com/2018/09/09/blog-post-1-ways-of-seeing-by-john-berger/)
+
 
 * Jon
 
