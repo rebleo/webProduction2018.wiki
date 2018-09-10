@@ -1,12 +1,13 @@
 #### Week 2 - Wednesday September 12
-* Web Dev Work Flow: Assets + Directories
+* Discuss Reading Responses 
+* HW Discussion 
+* Web Dev Work Flow: Directories, Unix + the Terminal
 * Running a Local Server
 * The Browser as Creative Tool
-*
-*
+* [video + audio tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
 ###### Tools:
-- [video + audio tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+- 
 
 ###### Resources:
 * MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
