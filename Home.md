@@ -24,7 +24,7 @@
 
 * Suhyeon
 
-* Amisha
+* Amisha - [Wordpress Blog](https://thewanderer193240104.wordpress.com/)
 
 * Jose Eros
 
