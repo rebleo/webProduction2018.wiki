@@ -12,7 +12,7 @@
 
 * Jon
 
-* Judy
+* Judy - [Wordpress Blog](https://judy20182019.wordpress.com/)
 
 * Markus
 
