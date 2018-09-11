@@ -37,7 +37,7 @@
 
 * Jon
 
-* Judy
+* Judy - [Blog Entry](https://judy20182019.wordpress.com/2018/09/11/understanding-a-photograph-john-berger-hw1/)
 
 * Markus
 
