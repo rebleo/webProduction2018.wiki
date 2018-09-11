@@ -59,6 +59,7 @@
 
 * Jackson
 
+* John [Blog Entry] (https://jdonohue134971982.wordpress.com/2018/09/11/understanding-a-photograph-john-berger/)
 
 
   
