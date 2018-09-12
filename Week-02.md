@@ -16,6 +16,10 @@
 * Josh Buchea - [HTML HEAD](https://github.com/joshbuchea/HEAD)
 
 ###### Assignment:
+* Viewing: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
+  4. Structuring Content
+  5. Creating Links 
+  6. Creating Lists
 * Using the Terminal, Sublime + Chrome workflow - create a webpage that relates to your recent creative work. This can be a portfolio, an artwork, or interactive media experience. Using your past knowledge of Web Dev - HTML, CSS + (perhaps) JavaScript, make it as robust and sophisticated as you can. If you know how to host it, put the site on your server and post the link below. If not, take a screenshot of the page, upload it to your blog + post a link to the hosted image by your name in the [wiki below](https://github.com/rebleo/webProduction2018/wiki/Week-02#student-works). 
 * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vanneaver Bush
 * Read: [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners-Lee
