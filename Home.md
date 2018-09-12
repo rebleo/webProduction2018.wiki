@@ -4,6 +4,8 @@
 ##### Student Blogs:
 * Sarah
 
+* John
+
 * Naomi
 
 * Aaron
@@ -11,8 +13,6 @@
 * Monet Alexandria - [Wordpress Blog](https://monetmedp28500.wordpress.com/)
 
 * Jon
-
-* John
 
 * Judy - [Wordpress Blog](https://judy20182019.wordpress.com/)
 
