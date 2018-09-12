@@ -25,3 +25,20 @@
 * [Share](https://github.com/rebleo/webProduction2018/wiki/Week-02#student-works): On your blog - write 1 - 3 paragraphs in response to the readings. Post a link to the wiki below.
 
 ###### Student Works:
+* Sarah
+* John
+* Naomi
+* Aaron
+* Monet
+* Jon
+* Judy
+* Markus
+* Tabs
+* Irving
+* Matteo
+* Suhyeon
+* Misha
+* Jose
+* Jonny
+* James
+* Jackson
