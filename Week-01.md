@@ -52,7 +52,7 @@
 * Amisha - [Blog Entry](https://thewanderer193240104.wordpress.com/2018/09/11/ways-of-seeing/)
 
 
-* Jose Eros
+* Jose Eros - [Blog Entry](https://josemedp285.wordpress.com/2018/09/12/responding-to-understanding-a-photograph/)
 
 * Jonathan
 
