@@ -60,7 +60,7 @@
 
 * Jackson
 
-* John # [Blog Entry](https://wordpress.com/post/jdonohue134971982.wordpress.com/10)
+* John [Blog Entry](https://wordpress.com/post/jdonohue134971982.wordpress.com/10)
 
 
   
