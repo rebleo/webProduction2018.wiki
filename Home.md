@@ -26,7 +26,7 @@
 
 * Amisha - [Wordpress Blog](https://thewanderer193240104.wordpress.com/)
 
-* Jose Eros
+* Jose Eros - [Wordpress Blog](https://josemedp285.wordpress.com/)
 
 * Jonathan
 
