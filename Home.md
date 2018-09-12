@@ -35,4 +35,4 @@
 
 * James - [Blog](https://jthaney-medp285.tumblr.com/)
 
-* Jackson
+* Jackson - [Blog](https://jacksonvu.wordpress.com/)
