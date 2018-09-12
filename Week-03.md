@@ -1,5 +1,8 @@
-
-
+#### Week 3 - Wednesday September 26
+* Discuss Reading Responses 
+* HW Discussion 
+* Intro to CSS
+* 
 ###### Tools:
 
 ###### Resources:
