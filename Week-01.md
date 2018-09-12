@@ -58,7 +58,7 @@
 
 * James - [Blog Entry](https://jthaney-medp285.tumblr.com/)
 
-* Jackson [Blog Entry](https://jacksonvu.wordpress.com/?p=13)
+* Jackson [Blog Entry](https://jacksonvu.wordpress.com/2018/09/12/understanding-a-photograph-response/)
 
 * John [Blog Entry](https://wordpress.com/post/jdonohue134971982.wordpress.com/10)
 
