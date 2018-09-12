@@ -7,6 +7,8 @@
 * [video + audio tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
 ###### Resources:
+* FM Sites - [Week1](https://fm.hunter.cuny.edu/~leopoldr/week1/)
+* FM Sites - Week2 - [ex1](https://fm.hunter.cuny.edu/~leopoldr/week2/html1/) + [ex2](https://fm.hunter.cuny.edu/~leopoldr/week2/html1-1/)
 * MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * [MDN - Media Elements w/ HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 * [W3 Schools - HTML](https://www.w3schools.com/html/default.asp)
