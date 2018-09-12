@@ -49,7 +49,8 @@
 
 * Suhyeon
 
-* Amisha - [Blog Entry] (https://thewanderer193240104.wordpress.com/2018/09/11/ways-of-seeing/)
+* Amisha - [Blog Entry](https://thewanderer193240104.wordpress.com/2018/09/11/ways-of-seeing/)
+
 
 * Jose Eros
 
