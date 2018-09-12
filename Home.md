@@ -22,8 +22,8 @@
 
 * Matteo
 
-* Suhyeon [Wordpress Blog](https://wordpress.com/view/ringo727.wordpress.com)
-[slideshow](http://fmundergrad.hunter.cuny.edu/~parks/week1/week1.html)
+* Suhyeon [[Wordpress Blog]](https://wordpress.com/view/ringo727.wordpress.com)
+[[Slideshow]](http://fmundergrad.hunter.cuny.edu/~parks/week1/week1.html)
 
 * Amisha - [Wordpress Blog](https://thewanderer193240104.wordpress.com/)
 
