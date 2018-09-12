@@ -60,7 +60,7 @@
 
 * Jackson
 
-* John - Blog Post
+* John - 
 
 
   
