@@ -33,6 +33,6 @@
 
 * Jonathan
 
-* James
+* James - [Blog](https://jthaney-medp285.tumblr.com/)
 
 * Jackson
