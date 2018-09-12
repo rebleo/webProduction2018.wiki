@@ -22,7 +22,7 @@
 
 * Irving - [Wordpress Blog](https://irvinglaflame.wordpress.com/)
 
-* Matteo
+* Matteo - [Wordpress Blog](https://matteosjournal.wordpress.com/)
 
 * Suhyeon [[Wordpress Blog]](https://wordpress.com/view/ringo727.wordpress.com)
 [[Slideshow]](http://fmundergrad.hunter.cuny.edu/~parks/week1/week1.html)
