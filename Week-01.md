@@ -58,7 +58,7 @@
 
 * James - [Blog Entry](https://jthaney-medp285.tumblr.com/)
 
-* Jackson
+* Jackson [Blog Entry](https://jacksonvu.wordpress.com/?p=13)
 
 * John [Blog Entry](https://wordpress.com/post/jdonohue134971982.wordpress.com/10)
 
