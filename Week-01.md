@@ -26,7 +26,7 @@
   * [GitHub for Poets](https://www.youtube.com/watch?v=bFVtrlyH-kc&feature=youtu.be), [Complete P5.js Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) + [Intro 2 HTML + CSS  Videos 8.1 - 8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Dan Shiffman
 
 ###### Homework:
-* Sarah
+* Sarah - [Blog Entry #1] (https://boux285.tumblr.com/post/178004383069/blog-1)
 
 * Naomi
 
