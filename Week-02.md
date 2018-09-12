@@ -4,8 +4,6 @@
 * Web Dev Work Flow: Directories, Unix + the Terminal
 * Demo: Running a Local Server
 * HTML Lecture
-
-###### Tools:
 * [video + audio tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
 ###### Resources:
