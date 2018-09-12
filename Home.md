@@ -2,7 +2,7 @@
 ##### You can visit the [class website here](https://github.com/rebleo/webProduction2018)
 
 ##### Student Blogs:
-* Sarah
+* Sarah https://boux285.tumblr.com
 
 * John
 
