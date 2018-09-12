@@ -25,6 +25,7 @@
 * [Share](https://github.com/rebleo/webProduction2018/wiki/Week-02#student-works): On your blog - write 1 - 3 paragraphs in response to the readings. Post a link to the wiki below.
 
 ###### Student Works:
+* Rebecca - [My Great Blog Post](https://github.com/rebleo/webProduction2018) + [My Great Code HW]()
 * Sarah
 * John
 * Naomi
