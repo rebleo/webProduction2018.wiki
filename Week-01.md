@@ -56,7 +56,7 @@
 
 * Jonathan
 
-* James
+* James - [Blog Entry](https://jthaney-medp285.tumblr.com/)
 
 * Jackson
 
