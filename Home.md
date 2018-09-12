@@ -18,7 +18,7 @@
 
 * Markus
 
-* Tabata - [Wordpress Blog](https://tabsmm543279126.wordpress.com/)
+* Tabata - [Wordpress Blog](https://tabsmm543279126.wordpress.com/) [Slideshow](file:///Network/Servers/edam.hunter.cuny.edu/Volumes/Undergraduate3/UGrad_accounts4/merat/Downloads/webProduction2018-master/week1/slideshow.html)
 
 * Irving - [Wordpress Blog](https://irvinglaflame.wordpress.com/)
 
