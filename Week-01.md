@@ -45,7 +45,7 @@
 
 * Irving - [Blog Entry](https://irvinglaflame.wordpress.com/2018/09/12/understanding-a-photograph-blog-post-1/)
 
-* Matteo
+* Matteo - [Blog Entry](https://wordpress.com/read/feeds/72044097/posts/1993994138)
 
 * Suhyeon
 
@@ -64,4 +64,3 @@
 
 
   
-
