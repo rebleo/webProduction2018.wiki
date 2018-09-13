@@ -55,7 +55,7 @@
 
 * Jose Eros - [Blog Entry](https://josemedp285.wordpress.com/2018/09/12/responding-to-understanding-a-photograph/) - [Slideshow](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/homework/week1/slideshow.html)
 
-* Jonathan - [Slideshow](file:///Network/Servers/edam.hunter.cuny.edu/Volumes/Undergraduate3/UGrad_accounts4/santosj/Sites/slideshow.html/)
+* Jonathan - [Slideshow](http://edam.hunter.cuny.edu/~santosj/slideshow.html)
 
 * James - [Blog Entry](https://jthaney-medp285.tumblr.com/), [Slideshow](http://fmundergrad.hunter.cuny.edu/~thaneyj/week1/)
 
