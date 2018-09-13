@@ -18,7 +18,7 @@
 
 * Markus
 
-* Tabata - [Wordpress Blog](https://tabsmm543279126.wordpress.com/)
+* Tabata - [Wordpress Blog](https://tabsmm543279126.wordpress.com/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/slideshow.html)
 
 * Irving - [Wordpress Blog](https://irvinglaflame.wordpress.com/)
 
