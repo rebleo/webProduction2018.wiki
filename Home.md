@@ -10,7 +10,7 @@
 
 * Aaron
 
-* Monet- [Wordpress Blog](https://monetmedp28500.wordpress.com/)[Slideshow](http://fmundergrad.hunter.cuny.edu/~hicksm/slideshow.html)
+* Monet- [Wordpress Blog](https://monetmedp28500.wordpress.com/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~hicksm/slideshow.html)
 
 * Jon
 
