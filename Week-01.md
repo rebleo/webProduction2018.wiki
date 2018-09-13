@@ -43,7 +43,7 @@
 
 * Tabata - [Blog Entry](https://tabsmm543279126.wordpress.com/2018/09/06/john-berger-the-perception-of-the-arts/#more-28)
 
-* Irving - [Blog Entry](https://irvinglaflame.wordpress.com/2018/09/12/understanding-a-photograph-blog-post-1/)
+* Irving - [Blog Entry](https://irvinglaflame.wordpress.com/2018/09/12/understanding-a-photograph-blog-post-1/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/homework/week1/slideshow.html)
 
 * Matteo - [Blog Entry](https://wordpress.com/read/feeds/72044097/posts/1993994138)
 
