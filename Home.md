@@ -6,7 +6,7 @@
 
 * John
 
-* Naomi https://nayomay0412.wixsite.com/website
+* Naomi https://nayomay0412.wixsite.com/website http://fmundergrad.hunter.cuny.edu/~garcianm/medp150/hw9.html 
 
 * Aaron
 
