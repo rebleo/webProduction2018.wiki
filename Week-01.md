@@ -57,7 +57,7 @@
 
 * Jonathan - [Slideshow](file:///Network/Servers/edam.hunter.cuny.edu/Volumes/Undergraduate3/UGrad_accounts4/santosj/Sites/slideshow.html/)
 
-* James - [Blog Entry](https://jthaney-medp285.tumblr.com/)
+* James - [Blog Entry](https://jthaney-medp285.tumblr.com/), [Slideshow](http://fmundergrad.hunter.cuny.edu/~thaneyj/week1/)
 
 * Jackson [Blog Entry](https://jacksonvu.wordpress.com/2018/09/12/understanding-a-photograph-response/)
 
