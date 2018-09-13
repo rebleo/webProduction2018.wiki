@@ -6,6 +6,8 @@
 * HTML Lecture
 * [video + audio tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
+[** Class Notes](https://github.com/rebleo/webProduction2018/blob/master/week2/week2.pdf)
+
 ###### Resources:
 * FM Sites - [Week1](https://fm.hunter.cuny.edu/~leopoldr/week1/)
 * FM Sites - Week2 - [ex1](https://fm.hunter.cuny.edu/~leopoldr/week2/html1/) + [ex2](https://fm.hunter.cuny.edu/~leopoldr/week2/html1-1/)
