@@ -14,7 +14,7 @@
 
 * Jon
 
-* Judy - [Wordpress Blog](https://judy20182019.wordpress.com/)
+* Judy - [Wordpress Blog](https://judy20182019.wordpress.com/) [+Medp 150 page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/)
 
 * Markus
 
