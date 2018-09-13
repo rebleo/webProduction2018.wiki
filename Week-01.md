@@ -37,7 +37,7 @@
 
 * Jon
 
-* Judy - [Blog Entry](https://judy20182019.wordpress.com/2018/09/11/understanding-a-photograph-john-berger-hw1/)
+* Judy - [Blog Entry](https://judy20182019.wordpress.com/2018/09/11/understanding-a-photograph-john-berger-hw1/) [Slide Show](http://fmundergrad.hunter.cuny.edu/~luj/medp150/week_1.html)
 
 * Markus
 
@@ -51,7 +51,6 @@
 [[Slideshow]](http://fmundergrad.hunter.cuny.edu/~parks/week1/week1.html)
 
 * Amisha - [Blog Entry](https://thewanderer193240104.wordpress.com/2018/09/11/ways-of-seeing/)
-
 
 * Jose Eros - [Blog Entry](https://josemedp285.wordpress.com/2018/09/12/responding-to-understanding-a-photograph/)
 
