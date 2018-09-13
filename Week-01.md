@@ -52,6 +52,7 @@
 
 
 * Amisha - [Blog Entry](https://thewanderer193240104.wordpress.com/2018/09/11/ways-of-seeing/)
+[Slideshow](file:///Network/Servers/edam.hunter.cuny.edu/Volumes/Undergraduate3/UGrad_accounts4/ranaa/Sites/med285/homework/week1/slideshow.html)
 
 * Jose Eros - [Blog Entry](https://josemedp285.wordpress.com/2018/09/12/responding-to-understanding-a-photograph/) - [Slideshow](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/homework/week1/slideshow.html)
 
