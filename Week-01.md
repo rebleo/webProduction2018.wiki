@@ -47,7 +47,8 @@
 
 * Matteo - [Blog Entry](https://wordpress.com/read/feeds/72044097/posts/1993994138)
 
-* Suhyeon
+* Suhyeon - [[Wordpress Blog]](https://wordpress.com/view/ringo727.wordpress.com)
+[[Slideshow]](http://fmundergrad.hunter.cuny.edu/~parks/week1/week1.html)
 
 * Amisha - [Blog Entry](https://thewanderer193240104.wordpress.com/2018/09/11/ways-of-seeing/)
 
