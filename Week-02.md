@@ -35,7 +35,7 @@
 * John
 * Naomi
 * Aaron
-* Monet
+* Monet- [My Blog Post](https://wordpress.com/post/monetmedp28500.wordpress.com/14) +
 * Jon
 * Judy
 * Markus
