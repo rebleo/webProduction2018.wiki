@@ -41,7 +41,7 @@
 
 * Markus
 
-* Tabata - [Blog Entry](https://tabsmm543279126.wordpress.com/2018/09/06/john-berger-the-perception-of-the-arts/#more-28) - [Slideshow](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/slideshow.html)
+* Tabata - [Blog Entry](https://tabs0mm.wordpress.com/2018/09/06/john-berger-the-perception-of-the-arts/) - [Slideshow](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/slideshow.html)
 
 * Irving - [Blog Entry](https://irvinglaflame.wordpress.com/2018/09/12/understanding-a-photograph-blog-post-1/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/homework/week1/slideshow.html)
 
