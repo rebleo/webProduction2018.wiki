@@ -39,7 +39,7 @@
 * Jon
 * Judy
 * Markus
-* Tabs - [Blog Post](https://tabsmm543279126.wordpress.com/2018/09/25/long-live-the-web-as-we-may-think/)
+* Tabs - [Blog Post](https://tabs0mm.wordpress.com/2018/09/25/long-live-the-web-as-we-may-think/)
 * Irving
 * Matteo
 * Suhyeon
