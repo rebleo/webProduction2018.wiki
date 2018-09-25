@@ -39,7 +39,7 @@
 * Jon
 * Judy
 * Markus
-* Tabs
+* Tabs - [Blog Post](https://wordpress.com/post/tabsmm543279126.wordpress.com/33)
 * Irving
 * Matteo
 * Suhyeon
