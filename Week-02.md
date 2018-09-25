@@ -35,7 +35,7 @@
 * John
 * Naomi
 * Aaron
-* Monet- [My Blog Post](https://wordpress.com/post/monetmedp28500.wordpress.com/14) +
+* Monet- [My Blog Post](https://wordpress.com/post/monetmedp28500.wordpress.com/14) + [Code] (http://fmundergrad.hunter.cuny.edu/~hicksm/site%201.html)
 * Jon
 * Judy
 * Markus
