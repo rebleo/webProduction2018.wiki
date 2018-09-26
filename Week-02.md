@@ -33,7 +33,7 @@
 * Rebecca - [My Great Blog Post](https://github.com/rebleo/webProduction2018) + [My Great Code HW](https://fm.hunter.cuny.edu/~leopoldr/week2/html1-1/) + [iFrame Example Code](https://github.com/rebleo/webProduction2018/blob/master/week2/index.html)
 * Sarah
 * John
-* Naomi
+* Naomi [Blog 2] https://nayomay0412.wixsite.com/website
 * Aaron
 * Monet- [My Blog Post](https://wordpress.com/post/monetmedp28500.wordpress.com/14) + [Code] (http://fmundergrad.hunter.cuny.edu/~hicksm/site%201.html)
 * Jon
