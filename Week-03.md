@@ -27,6 +27,9 @@
   * 3 - Typography
 
 * Code: Complete [Learn CSS Layout Tutorial](http://learnlayout.com/)
+* "Read":[Evolution of the Web](http://evolutionofweb.appspot.com/)
+* Read: [Who Controls Your Data](https://www.engadget.com/2018/09/04/who-controls-your-data/) - 
+Write 1-3 paragraphs on your blog and post a link to it [below](https://github.com/rebleo/infoWeb2018/wiki/Week-04#student-work) in reaction to the article.
 * Your assignment the next two weeks is to create an interactive self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. For next week: create a DETAILED sitemap and wireframe for your site. This can be done digitally or by hand. It must include the CONTENT (copy, images + videos) you intend to include as well as a thoughtful design and color scheme. Create images from your sketches, post them to your server or blog with a link to the [wiki below](https://github.com/rebleo/webProduction2018/wiki/Week-03#student-works) 
 
 * {Extra Code Challenge} - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 03 - rebleo/webProduction2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
