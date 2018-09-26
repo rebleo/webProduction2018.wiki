@@ -44,7 +44,7 @@
 * Matteo
 * Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web/) + [Web page - iframe](http://fmundergrad.hunter.cuny.edu/~parks/med285/new.html)
 * Misha
-* Jose 
+* Jose - [Code](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/welcome.html)
 * Jonny
 * James
 * Jackson
