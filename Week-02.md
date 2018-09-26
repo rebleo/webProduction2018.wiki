@@ -42,7 +42,7 @@
 * Tabs - [Blog Post](https://tabs0mm.wordpress.com/2018/09/25/long-live-the-web-as-we-may-think/) + [Code](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
 * Irving
 * Matteo
-* Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web/)[Web page - iframe](http://fmundergrad.hunter.cuny.edu/~parks/med285/new.html)
+* Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web/)[Web page - iframe], (http://fmundergrad.hunter.cuny.edu/~parks/med285/new.html)
 * Misha
 * Jose 
 * Jonny
