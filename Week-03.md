@@ -5,7 +5,7 @@
 * Intro to CSS
 
 ###### Resources:
-* HTML:
+HTML:
   * [W3 Semantic HTML](https://www.w3schools.com/html/html5_semantic_elements.asp)
   * [HTML Cheatsheet](https://websitesetup.org/html5-cheat-sheet/)
 * CSS:
