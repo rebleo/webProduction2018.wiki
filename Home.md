@@ -12,7 +12,7 @@
 
 * Monet- [Wordpress Blog](https://monetmedp28500.wordpress.com/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~hicksm/slideshow.html)
 
-* Jon
+* Jon [Website](http://fmundergrad.hunter.cuny.edu/~johnsonj/medp150/)
 
 * Judy - [Wordpress Blog](https://judy20182019.wordpress.com/) [+Medp 150 page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/)
 
