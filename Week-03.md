@@ -5,10 +5,10 @@
 * Intro to CSS
 
 ###### Resources:
-HTML:
+* HTML:
   * [W3 Semantic HTML](https://www.w3schools.com/html/html5_semantic_elements.asp)
   * [HTML Cheatsheet](https://websitesetup.org/html5-cheat-sheet/)
-CSS:
+* CSS:
   * [W3 Schools CSS Tutorial](https://www.w3schools.com/css/default.asp)
   * [MDN Simple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
   * [MDN Nesting Selectors](https://developer.mozilla.org/enUS/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
