@@ -5,6 +5,7 @@
 * Intro to CSS
 
 ###### Resources:
+* [HTML Cheatsheet](https://websitesetup.org/html5-cheat-sheet/)
 * [Learn CSS](http://learnlayout.com/)
 * [W3 Schools CSS Tutorial](https://www.w3schools.com/css/default.asp)
 
@@ -17,6 +18,7 @@
  * 1. Getting Started
  * 2. CSS Core
  * 3. Typography
-* Pick a website you think is well designed. Sketch out (by hand or digitally) a site map of at least three layers of HTML pages + a wireframe of the front page of this website. Take pictures or scan your drawings - post a link to your work below along with the website you researched below.
+
+* 
 
 ###### Works:
