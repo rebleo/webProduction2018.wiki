@@ -35,7 +35,7 @@
 * John
 * Naomi [Blog 2] https://nayomay0412.wixsite.com/website
 * Aaron
-* Monet- [My Blog Post](https://wordpress.com/post/monetmedp28500.wordpress.com/14) + [Code] (http://fmundergrad.hunter.cuny.edu/~hicksm/site%201.html)
+* Monet- [My Blog Post](https://monetmedp28500.wordpress.com) + [Code] (http://fmundergrad.hunter.cuny.edu/~hicksm/site%201.html)
 * Jon
 * Judy- [Web page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/wp_week2.html) + [Blog 2](https://wordpress.com/post/judy20182019.wordpress.com/4)
 * Markus
