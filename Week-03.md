@@ -32,3 +32,20 @@
 * {Extra Code Challenge} - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 03 - rebleo/webProduction2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
 
 ###### Student Works:
+* Sarah
+* John
+* Naomi 
+* Aaron
+* Monet
+* Jon
+* Judy
+* Markus
+* Tabs 
+* Irving
+* Matteo
+* Suhyeon 
+* Misha
+* Jose 
+* Jonny
+* James
+* Jackson
