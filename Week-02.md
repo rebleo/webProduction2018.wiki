@@ -43,7 +43,7 @@
 * Irving - [Blog Post](https://irvinglaflame.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web-blog-post-2/) +[Web Page](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/newindex.html)
 * Matteo [Blog Post](https://wordpress.com/post/matteosjournal.wordpress.com/50) + [Website](http://fmundergrad.hunter.cuny.edu/~mulem/websites/matteo.html) 
 Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web/) + [Web page - iframe](http://fmundergrad.hunter.cuny.edu/~parks/med285/new.html)
-* Misha - [Code](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/homework/week2/misha.html)
+* Misha - [Code](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/homework/week2/misha.html) - [Blog Post](https://wordpress.com/view/thewanderer193240104.wordpress.com)
 * Jose - [Blog Post](https://josemedp285.wordpress.com/2018/09/26/responding-to-as-we-may-think-and-long-live-the-web/) - [Code](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/welcome.html)
 * Jonny
 * James - [Blog Post](https://jthaney-medp285.tumblr.com/post/178476766132/blog-post-ii), [Website](http://fmundergrad.hunter.cuny.edu/~thaneyj/website/index.html)
