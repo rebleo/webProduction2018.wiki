@@ -16,7 +16,7 @@
 
 * Judy - [Wordpress Blog](https://judy20182019.wordpress.com/) [+Medp 150 page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/)
 
-* Markus
+* Markus [Wordpress Blog] (https://markusmartinez.wordpress.com) 
 
 * Tabata - [Wordpress Blog](https://tabsmm543279126.wordpress.com/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/slideshow.html)
 
