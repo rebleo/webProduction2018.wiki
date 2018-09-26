@@ -19,13 +19,13 @@
 
 ###### Assignment:
 * Viewing 1: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
-  * 4. Structuring Content
-  * 5. Creating Links
-  * 6. Creating Lists
+  * 4 - Structuring Content
+  * 5 - Creating Links
+  * 6 - Creating Lists
 * Viewing 2: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
-  * 1. Getting Started
-  * 2. CSS Core
-  * 3. Typography
+  * 1 - Getting Started
+  * 2 - CSS Core
+  * 3 - Typography
 
 * Code: Complete [Learn CSS](http://learnlayout.com/)
 
