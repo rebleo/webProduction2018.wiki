@@ -44,7 +44,7 @@
 * Matteo
 * Suhyeon
 * Misha
-* Jose - [Code](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/welcome.html)
+* Jose 
 * Jonny
 * James
 * Jackson
