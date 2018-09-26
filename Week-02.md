@@ -37,7 +37,7 @@
 * Aaron
 * Monet- [My Blog Post](https://wordpress.com/post/monetmedp28500.wordpress.com/14) + [Code] (http://fmundergrad.hunter.cuny.edu/~hicksm/site%201.html)
 * Jon
-* Judy
+* Judy- [Web page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/wp_week2.html)
 * Markus
 * Tabs - [Blog Post](https://tabs0mm.wordpress.com/2018/09/25/long-live-the-web-as-we-may-think/)
 * Irving
