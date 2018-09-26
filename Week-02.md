@@ -40,7 +40,7 @@
 * Judy- [Web page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/wp_week2.html) + [Blog 2](https://wordpress.com/post/judy20182019.wordpress.com/4)
 * Markus
 * Tabs - [Blog Post](https://tabs0mm.wordpress.com/2018/09/25/long-live-the-web-as-we-may-think/) + [Code](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
-* Irving - [Web Page](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/newindex.html)
+* Irving - [Blog Post](https://irvinglaflame.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web-blog-post-2/) [Web Page](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/newindex.html)
 * Matteo
 * Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/09/26/as-we-may-think-long-live-the-web/) + [Web page - iframe](http://fmundergrad.hunter.cuny.edu/~parks/med285/new.html)
 * Misha
