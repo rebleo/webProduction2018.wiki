@@ -1,8 +1,9 @@
 #### Week 3 - Wednesday September 26
 * Discuss Reading Responses 
 * HW Discussion
-* Designing a Website: Sitemaps + Wireframes 
+* Designing for the web: Sitemaps + Wireframes 
 * Intro to CSS
+* the web as self portrait
 
 ###### Resources:
 * HTML:
