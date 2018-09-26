@@ -14,7 +14,7 @@
   * [MDN Nesting Selectors](https://developer.mozilla.org/enUS/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
   * [MDN Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
   * [MDN Psuedo-Classes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
- * [MDN Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
+  * [MDN Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
 
 ###### Assignment:
 * Viewing 1: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
