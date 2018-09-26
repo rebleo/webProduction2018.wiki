@@ -27,6 +27,6 @@
   * 2 - CSS Core
   * 3 - Typography
 
-* Code: Complete [Learn CSS](http://learnlayout.com/)
+* Code: Complete [Learn CSS Layout Tutorial](http://learnlayout.com/)
 
 ###### Works:
