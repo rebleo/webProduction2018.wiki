@@ -10,13 +10,13 @@
 
 ###### Assignment:
 * Viewing 1: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
-  * 4. Structuring Content
-  * 5. Creating Links
-  * 6. Creating Lists
+ * 4. Structuring Content
+ * 5. Creating Links
+ * 6. Creating Lists
 * Viewing 2: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
-  * 1. Getting Started
-  * 2. CSS Core
-  * 3. Typography
+ * 1. Getting Started
+ * 2. CSS Core
+ * 3. Typography
 * Pick a website you think is well designed. Sketch out (by hand or digitally) a site map of at least three layers of HTML pages + a wireframe of the front page of this website. Take pictures or scan your drawings - post a link to your work below along with the website you researched below.
 
 ###### Works:
