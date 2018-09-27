@@ -6,6 +6,7 @@
 * the web as self portrait
 
 [** Class Notes](https://github.com/rebleo/webProduction2018/blob/master/week03/week3.pdf)
+
 **[Python Server for Windows Notes](https://github.com/rebleo/webProduction2018/blob/master/week03/week2windows.pdf) -- download this pdf so you have the link to the MDN tutorial
 
 ###### Resources:
