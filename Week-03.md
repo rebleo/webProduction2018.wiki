@@ -5,6 +5,8 @@
 * Intro to CSS
 * the web as self portrait
 
+**[Python Server for Windows Notes](https://github.com/rebleo/webProduction2018/blob/master/week03/week2windows.pdf)
+
 ###### Resources:
 * HTML:
   * [W3 Semantic HTML](https://www.w3schools.com/html/html5_semantic_elements.asp)
