@@ -62,7 +62,7 @@
 
 * Jackson [Blog Entry](https://jacksonvu.wordpress.com/2018/09/12/understanding-a-photograph-response/)
 
-* John [Blog Entry](https://wordpress.com/post/jdonohue134971982.wordpress.com/10)
+* John [Blog Entry](https://wordpress.com/post/jdonohue134971982.wordpress.com/10) | [Slideshow](http://fmundergrad.hunter.cuny.edu/~donohuej/medp285/week1/index.html)
 
 
   
