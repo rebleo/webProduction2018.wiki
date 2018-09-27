@@ -4,7 +4,7 @@
 ##### Student Blogs:
 * Sarah [Blog](https://boux285.tumblr.com)
 
-* John
+* John- [Wordpress Blog](jdonohue134971982.wordpress.com)
 
 * Naomi https://nayomay0412.wixsite.com/website http://fmundergrad.hunter.cuny.edu/~garcianm/medp150/hw9.html 
 
