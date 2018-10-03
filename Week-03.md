@@ -46,7 +46,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Aaron
 * Monet [Blog Post](https://monetmedp28500.wordpress.com/)
 * Jon
-* Judy
+* Judy [Blog Post](https://judy20182019.wordpress.com/2018/10/03/week-3/)
 * Markus
 * Tabs 
 * Irving
