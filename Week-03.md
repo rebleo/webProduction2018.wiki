@@ -53,7 +53,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Matteo
 * Suhyeon 
 * Misha
-* Jose 
+* Jose [Blog Post](https://josemedp285.wordpress.com/2018/10/03/responding-to-who-controls-your-data/)
 * Jonny
 * James
 * Jackson [Wireframes](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/week3.html) 
