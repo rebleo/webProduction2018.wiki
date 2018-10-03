@@ -47,7 +47,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Monet [Blog Post](https://monetmedp28500.wordpress.com/) [Website](http://fmundergrad.hunter.cuny.edu/~hicksm)
 * Jo
 * Judy [Blog Post](https://judy20182019.wordpress.com/2018/10/03/week-3/) , [Wire Frame](https://judy20182019.wordpress.com/2018/10/03/wire-frame/)
-* Markus
+* Markus- Blog Post: https://markusmartinez.wordpress.com/blog/
 * Tabs [Blog Post](https://tabs0mm.wordpress.com/2018/10/03/big-brother-of-data/)
 * Irving [Blog Post](https://irvinglaflame.wordpress.com/2018/10/03/who-controls-your-data-blog-post-3/)
 * Matteo
