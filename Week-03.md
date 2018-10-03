@@ -52,7 +52,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Irving
 * Matteo
 * Suhyeon 
-* Misha
+* Misha [Blog Post](https://thewanderer193240104.wordpress.com/2018/10/03/who-controls-your-data/)
 * Jose [Blog Post](https://josemedp285.wordpress.com/2018/10/03/responding-to-who-controls-your-data/)
 * Jonny
 * James - [Blog Post](https://jthaney-medp285.tumblr.com/post/178698756732/blog-post-iii)
