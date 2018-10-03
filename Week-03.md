@@ -44,7 +44,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * John
 * Naomi 
 * Aaron
-* Monet
+* Monet [Blog Post](monetmedp28500.wordpress.com)
 * Jon
 * Judy
 * Markus
