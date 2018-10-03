@@ -51,7 +51,8 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Tabs [Blog Post](https://tabs0mm.wordpress.com/2018/10/03/big-brother-of-data/)
 * Irving [Blog Post](https://irvinglaflame.wordpress.com/2018/10/03/who-controls-your-data-blog-post-3/)
 * Matteo
-* Suhyeon 
+* Suhyeon [Blog Post]( https://ringo727.wordpress.com/2018/10/03/who-controls-your-data-evolution-of-the-web/ ) [Wireframes]( https://ringo727.wordpress.com/2018/10/03/wireframe/ ) 
+
 * Misha [Blog Post](https://thewanderer193240104.wordpress.com/2018/10/03/who-controls-your-data/)
 * Jose [Blog Post](https://josemedp285.wordpress.com/2018/10/03/responding-to-who-controls-your-data/)
 * Jonny
