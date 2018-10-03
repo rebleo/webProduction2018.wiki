@@ -1,3 +1,8 @@
+#### Week 4 - Wednesday October 3
+* Discuss Reading Responses 
+* Self Portrait Site - Maps + Wireframes Discussion
+* CSS Positioning
+
 ###### Tools:
 
 ###### Resources:
