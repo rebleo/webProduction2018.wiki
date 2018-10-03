@@ -48,4 +48,4 @@
 * Jose - [Blog Post](https://josemedp285.wordpress.com/2018/09/26/responding-to-as-we-may-think-and-long-live-the-web/) - [Code](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/index.html)
 * Jonny [Code](http://fmundergrad.hunter.cuny.edu/~santosj/index.html)
 * James - [Blog Post](https://jthaney-medp285.tumblr.com/post/178476766132/blog-post-ii), [Website](http://fmundergrad.hunter.cuny.edu/~thaneyj/website/index.html)
-* Jackson[Web Page](http://fmundergrad.hunter.cuny.edu/~vuj/medp150/)
+* Jackson[Web Page](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/)
