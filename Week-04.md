@@ -14,8 +14,9 @@
 * [MDN More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
 
 ###### Assignment:
-* Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write 1-3 paragraphs in response and post a link below.
+* Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write 1-3 paragraphs in response and post a link below by 2pm the day of class.
 * "Read": [A Five Minute Guide to Better Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
 * Your assignment this week is to create a web-based self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. Upload it to your Hunter Server and post the public URL by your name in the [wiki below](https://github.com/rebleo/webProduction2018/wiki/Week-04#student-works)
 
 ###### Student Works:
+
