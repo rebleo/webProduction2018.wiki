@@ -44,14 +44,14 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * John [Blog](jdonohue134971982.wordpress.com/2018/09/26/article-response/)
 * Naomi 
 * Aaron
-* Monet [Blog Post](https://monetmedp28500.wordpress.com/) (Website)[http://fmundergrad.hunter.cuny.edu/~hicksm]
-* Jon
+* Monet [Blog Post](https://monetmedp28500.wordpress.com/) [Website](http://fmundergrad.hunter.cuny.edu/~hicksm)
+* Jo
 * Judy [Blog Post](https://judy20182019.wordpress.com/2018/10/03/week-3/) , [Wire Frame](https://judy20182019.wordpress.com/2018/10/03/wire-frame/)
 * Markus
 * Tabs [Blog Post](https://tabs0mm.wordpress.com/2018/10/03/big-brother-of-data/)
 * Irving [Blog Post](https://irvinglaflame.wordpress.com/2018/10/03/who-controls-your-data-blog-post-3/)
 * Matteo
-* Suhyeon [Blog Post]( https://ringo727.wordpress.com/2018/10/03/who-controls-your-data-evolution-of-the-web/ ) [Wireframes]( https://ringo727.wordpress.com/2018/10/03/wireframe/ ) 
+* Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/10/03/who-controls-your-data-evolution-of-the-web/ ) [Wireframes]( https://ringo727.wordpress.com/2018/10/03/wireframe/ ) 
 
 * Misha [Blog Post](https://thewanderer193240104.wordpress.com/2018/10/03/who-controls-your-data/)
 * Jose [Blog Post](https://josemedp285.wordpress.com/2018/10/03/responding-to-who-controls-your-data/)
