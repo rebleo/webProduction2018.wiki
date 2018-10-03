@@ -55,5 +55,5 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Misha [Blog Post](https://thewanderer193240104.wordpress.com/2018/10/03/who-controls-your-data/)
 * Jose [Blog Post](https://josemedp285.wordpress.com/2018/10/03/responding-to-who-controls-your-data/)
 * Jonny
-* James - [Blog Post](https://jthaney-medp285.tumblr.com/post/178698756732/blog-post-iii)
+* James - [Blog Post](https://jthaney-medp285.tumblr.com/post/178698756732/blog-post-iii), [Wireframe](https://jthaney-medp285.tumblr.com/post/178700378307/wireframe-diagrams-sitemap-1032018)
 * Jackson [Wireframes](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/week3.html) [Blog Post](https://jacksonvu.wordpress.com/2018/10/03/who-controls-our-data/) 
