@@ -16,6 +16,8 @@
 * [MDN More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
 
 ###### Assignment:
+* Viewing: 
+  * [Exporting Images for the Web](https://helpx.adobe.com/photoshop/how-to/export-image-web.html)
 * Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write 1-3 paragraphs in response and post a link below by 2pm the day of class.
 * "Read": [A Five Minute Guide to Better Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
 * Code Exercises: [Chrome Dev Tools + CSS](https://developers.google.com/web/tools/chrome-devtools/css/) +
