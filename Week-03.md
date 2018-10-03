@@ -40,7 +40,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * {Extra Code Challenge} - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 03 - rebleo/webProduction2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
 
 ###### Student Works:
-* Sarah
+* Sarah [Blog](https://boux285.tumblr.com/post/178699799209/blog-3)
 * John
 * Naomi 
 * Aaron
