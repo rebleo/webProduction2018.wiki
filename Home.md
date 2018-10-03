@@ -8,8 +8,6 @@
 
 * Naomi https://nayomay0412.wixsite.com/website http://fmundergrad.hunter.cuny.edu/~garcianm/medp150/hw9.html 
 
-* Aaron
-
 * Monet- [Wordpress Blog](https://monetmedp28500.wordpress.com/) [Slideshow](http://fmundergrad.hunter.cuny.edu/~hicksm/slideshow.html)
 
 * Jon [Website](http://fmundergrad.hunter.cuny.edu/~johnsonj/medp150/)
