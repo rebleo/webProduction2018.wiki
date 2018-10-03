@@ -48,7 +48,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Jon
 * Judy [Blog Post](https://judy20182019.wordpress.com/2018/10/03/week-3/)
 * Markus
-* Tabs 
+* Tabs [Blog Post](https://tabs0mm.wordpress.com/2018/10/03/big-brother-of-data/)
 * Irving
 * Matteo
 * Suhyeon 
