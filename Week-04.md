@@ -1,8 +1,9 @@
 #### Week 4 - Wednesday October 3
 * Discuss Reading Responses 
 * Self Portrait Site - Maps + Wireframes Discussion
+* Typography for the Web
 * CSS Positioning
-* Review #ids + .Classes
+* Look @ code: review #ids + .classes
 
 ###### Tools:
 * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
