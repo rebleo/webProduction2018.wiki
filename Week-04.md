@@ -2,6 +2,7 @@
 * Discuss Reading Responses 
 * Self Portrait Site - Maps + Wireframes Discussion
 * CSS Positioning
+* Review #ids + .Classes
 
 ###### Tools:
 
