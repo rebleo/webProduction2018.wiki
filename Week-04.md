@@ -5,6 +5,8 @@
 * CSS Positioning
 * Look @ code: review #ids + .classes
 
+[** Class Notes](https://github.com/rebleo/webProduction2018/blob/master/week04/week4.pdf)
+
 ###### Tools:
 * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
 * SFTP Software - [Cyber Duck](https://cyberduck.io/sftp/)
