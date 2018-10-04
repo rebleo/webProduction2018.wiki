@@ -43,7 +43,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Sarah [Blog](https://boux285.tumblr.com/post/178699799209/blog-3)
 * John [Blog](jdonohue134971982.wordpress.com/2018/09/26/article-response/) [wireframe](https://jdonohue134971982.wordpress.com/2018/10/03/20/)
 * Naomi 
-* Monet [Blog Post](https://monetmedp28500.wordpress.com/) [Website](http://fmundergrad.hunter.cuny.edu/~hicksm)
+* Monet [Blog Post](https://monetmedp28500.wordpress.com/)the webpage and sitemap is here!! [Website] (http://fmundergrad.hunter.cuny.edu/~hicksm) the descriptions are here!
 * Jon
 * Judy [Blog Post](https://judy20182019.wordpress.com/2018/10/03/week-3/) , [Wire Frame](https://judy20182019.wordpress.com/2018/10/03/wire-frame/)
 * Markus [Blog Post](https://markusmartinez.wordpress.com/blog/)
