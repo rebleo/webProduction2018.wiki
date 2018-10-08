@@ -60,7 +60,7 @@
 
 * Markus
 
-* Tabs
+* Tabs [blogpost](https://tabs0mm.wordpress.com/2018/10/08/paid-position-or-vanity/)
 
 * Irving 
 
