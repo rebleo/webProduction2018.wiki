@@ -66,7 +66,7 @@
 
 * Matteo 
 
-* Suhyeon 
+* Suhyeon [Self-Portrait](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/Portrait/index.html)
 
 * Misha
 
