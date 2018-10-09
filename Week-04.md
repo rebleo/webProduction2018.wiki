@@ -68,9 +68,9 @@
 
 * Suhyeon [Self-Portrait](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/Portrait/index.html)
 
-* Misha
+* Misha  [Blogpost](https://thewanderer193240104.wordpress.com/2018/10/09/the-follower-factory/)
 
-* Jose
+* Jose 
 
 * Jonny
 
