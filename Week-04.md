@@ -74,6 +74,6 @@
 
 * Jonny
 
-* James 
+* James - [Blog post](https://jthaney-medp285.tumblr.com/post/178915989022/blog-post-iii)
 
 * Jackson 
