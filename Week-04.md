@@ -52,7 +52,7 @@
 
 * Naomi 
 
-* Monet (file:///Volumes/hicksm/Sites/frontend.html)
+* Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/frontend.html) 
 
 * Jon 
 
