@@ -66,7 +66,7 @@
 
 * Matteo 
 
-* Suhyeon [Self-Portrait](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/Portrait/index.html)
+* Suhyeon [Self-Portrait](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/Portrait/index.html)[Blogpost](https://ringo727.wordpress.com/2018/10/10/the-follower-factory/)
 
 * Misha  [Blogpost](https://thewanderer193240104.wordpress.com/2018/10/09/the-follower-factory/)
 
