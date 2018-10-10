@@ -56,7 +56,7 @@
 
 * Jon 
 
-* Judy [Self Portrait](http://fmundergrad.hunter.cuny.edu/~luj/self_portrait/)
+* Judy [Self Portrait](http://fmundergrad.hunter.cuny.edu/~luj/self_portrait/) + [Blog Post](judy20182019.wordpress.com/2018/10/10/the-following-factory/)
 
 * Markus
 
