@@ -75,6 +75,5 @@
 
 * Jonny
 
-* James - [Blog post](https://jthaney-medp285.tumblr.com/post/178915989022/blog-post-iii)
-
+* James - [Blog post](https://jthaney-medp285.tumblr.com/post/178915989022/blog-post-iii), [Website](http://fmundergrad.hunter.cuny.edu/~thaneyj/astrology/)
 * Jackson [Site](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/index.html) [Blog Post](https://jacksonvu.wordpress.com/2018/10/10/the-follower-factory/)
