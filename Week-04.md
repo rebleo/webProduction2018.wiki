@@ -52,7 +52,7 @@
 
 * Naomi 
 
-* Monet
+* Monet [blog][site](file:///Volumes/hicksm/Sites/frontend.html)
 
 * Jon 
 
