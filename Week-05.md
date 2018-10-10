@@ -29,7 +29,8 @@
 
 #### Assignment:
 * Read: [Understanding Comics](https://elearning.shisu.edu.cn/pluginfile.php/68463/mod_resource/content/0/Understanding%20Comics.pdf) - Scott McCloud, 1993 - [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf)
-* Using Responsive Web Design - Create a website inspired by the reading. Make sure it looks good across multiple platforms. You should find 3 CSS interactive elements you have not yet known about. 
+* Using Responsive Web Design - Create a website inspired by the reading. Make sure it looks good across multiple platforms. You should find 3 CSS interactive elements you have not yet known about. It doesn't have to be more than 1 page. 
+* Start thinking about what you want to do for your midterm. 
 
 ###### Student Works:
 * Sarah 
