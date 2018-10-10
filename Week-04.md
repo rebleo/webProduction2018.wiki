@@ -46,7 +46,7 @@
 * Your assignment this week is to create a web-based self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. Upload it to your Hunter Server and post the public URL by your name in the [wiki below](https://github.com/rebleo/webProduction2018/wiki/Week-04#student-works)
 
 ###### Student Works:
-* Sarah [Blog Post](https://boux285.tumblr.com/post/178920882824/blog-4)
+* Sarah [Blog Post](https://boux285.tumblr.com/post/178920882824/blog-4)/ [Site Map](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week4/home.html)
 
 * John [blog](http://jdonohue134971982.wordpress.com/2018/10/10/the-follower-factory/) // [site](http://fmundergrad.hunter.cuny.edu/~donohuej/medp285/week4/)
 
