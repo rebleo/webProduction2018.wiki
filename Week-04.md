@@ -68,7 +68,7 @@
 
 * Suhyeon [Self-Portrait](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/Portrait/index.html)-[Blogpost](https://ringo727.wordpress.com/2018/10/10/the-follower-factory/)
 
-* Misha  [Blogpost](https://thewanderer193240104.wordpress.com/2018/10/09/the-follower-factory/)
+* Misha  [Blogpost](https://thewanderer193240104.wordpress.com/2018/10/09/the-follower-factory/) - [Self Portrait] (http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/self_portrait/index.html)
 
 * Jose - [Blogpost](https://josemedp285.wordpress.com/2018/10/09/responding-to-the-follower-factory/) - [Self Portrait](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/selfportrait/selfportrait.html)
 
