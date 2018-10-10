@@ -48,9 +48,9 @@
 ###### Student Works:
 * Sarah [Blog Post](https://boux285.tumblr.com/post/178920882824/blog-4)
 
-* John [blog](jdonohue134971982.wordpress.com/2018/10/10/the-follower-factory/) // [site](http://fmundergrad.hunter.cuny.edu/~donohuej/medp285/week4/)
+* John [blog](http://jdonohue134971982.wordpress.com/2018/10/10/the-follower-factory/) // [site](http://fmundergrad.hunter.cuny.edu/~donohuej/medp285/week4/)
 
-* Naomi [Blog] (https://naomimgarcia.blogspot.com/2018/10/blog-for-oct-10th.html) http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html
+* Naomi [Blog](https://naomimgarcia.blogspot.com/2018/10/blog-for-oct-10th.html) http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html
 
 * Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/frontend.html) [blog](https://monetmedp28500.wordpress.com/2018/10/10/blog-post-4/)
 
