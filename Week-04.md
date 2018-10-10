@@ -76,4 +76,4 @@
 
 * James - [Blog post](https://jthaney-medp285.tumblr.com/post/178915989022/blog-post-iii)
 
-* Jackson 
+* Jackson [Blog Post](https://jacksonvu.wordpress.com/2018/10/10/the-follower-factory/)
