@@ -50,7 +50,7 @@
 
 * John [blog](jdonohue134971982.wordpress.com/2018/10/10/the-follower-factory/)
 
-* Naomi [Blog] (https://naomimgarcia.blogspot.com/2018/10/blog-for-oct-10th.html)
+* Naomi [Blog] (https://naomimgarcia.blogspot.com/2018/10/blog-for-oct-10th.html) http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html
 
 * Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/frontend.html) [blog](https://monetmedp28500.wordpress.com/2018/10/10/blog-post-4/)
 
