@@ -1,6 +1,7 @@
 #### Week 5 - Wednesday October 10
 * Discuss Reading
 * Discuss + Critique Interactive Self Portrait Sites
+* Responsive Web Design
 
 #### Assignment:
 
