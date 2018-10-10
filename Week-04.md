@@ -52,7 +52,7 @@
 
 * Naomi 
 
-* Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/frontend.html) 
+* Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/frontend.html) [blog](https://monetmedp28500.wordpress.com/2018/10/10/blog-post-4/)
 
 * Jon 
 
