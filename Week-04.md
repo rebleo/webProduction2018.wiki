@@ -60,7 +60,7 @@
 
 * Markus
 
-* Tabs [blogpost](https://tabs0mm.wordpress.com/2018/10/08/paid-position-or-vanity/)
+* Tabs [blogpost](https://tabs0mm.wordpress.com/2018/10/08/paid-position-or-vanity/) - [Self Portrait](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
 
 * Irving 
 
