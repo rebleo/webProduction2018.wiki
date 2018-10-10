@@ -48,7 +48,7 @@
 ###### Student Works:
 * Sarah [Blog Post](https://boux285.tumblr.com/post/178920882824/blog-4)
 
-* John
+* John [blog](jdonohue134971982.wordpress.com/2018/10/10/the-follower-factory/)
 
 * Naomi 
 
