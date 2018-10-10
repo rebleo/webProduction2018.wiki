@@ -49,7 +49,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Markus [Blog Post](https://markusmartinez.wordpress.com/blog/)
 * Tabs [Blog Post](https://tabs0mm.wordpress.com/2018/10/03/big-brother-of-data/) - [Wire Frame](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/sketch.html)
 * Irving [Blog Post](https://irvinglaflame.wordpress.com/2018/10/03/who-controls-your-data-blog-post-3/) [Wireframes](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/sitemap.html)
-* Matteo
+* Matteo [Wireframe](https://matteosjournal.wordpress.com/2018/10/10/wireframe/)
 * Suhyeon [Blog Post](https://ringo727.wordpress.com/2018/10/03/who-controls-your-data-evolution-of-the-web/ ) [Wireframes]( https://ringo727.wordpress.com/2018/10/03/wireframe/ ) 
 * Misha [Blog Post](https://thewanderer193240104.wordpress.com/2018/10/03/who-controls-your-data/)
   [Wireframes](https://thewanderer193240104.wordpress.com/2018/10/03/check-this-out-sitemap-wireframe/)
