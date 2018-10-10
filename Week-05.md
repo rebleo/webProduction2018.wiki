@@ -4,6 +4,8 @@
 * Responsive Web Design
 
 #### Assignment:
+* Read: [Understanding Comics](https://elearning.shisu.edu.cn/pluginfile.php/68463/mod_resource/content/0/Understanding%20Comics.pdf) [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud, 1993
+* Using Responsive Web Design - Create a website inspired by the reading. Make sure it looks good across multiple platforms. You should find 3 CSS interactive elements you have not yet known about. 
 
 ###### Student Works:
 * Sarah 
