@@ -64,7 +64,7 @@
 
 * Irving [Blogpost](https://irvinglaflame.wordpress.com/2018/10/10/the-follower-factory-blog-post-4/) - [Self Portrait](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/selfportraitsite/homepage.html)
 
-* Matteo [Self Portrait](http://fmundergrad.hunter.cuny.edu/~mulem/websites/Portrait/selfportrait.html) - [Blog Post](https://matteosjournal.wordpress.com/2018/10/10/web-production-1-blog-week-4/)
+* Matteo [Self Portrait](http://fmundergrad.hunter.cuny.edu/~mulem/websites/selfportrait.html) - [Blog Post](https://matteosjournal.wordpress.com/2018/10/10/web-production-1-blog-week-4/)
 
 * Suhyeon [Self-Portrait](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/Portrait/index.html)-[Blogpost](https://ringo727.wordpress.com/2018/10/10/the-follower-factory/)
 
