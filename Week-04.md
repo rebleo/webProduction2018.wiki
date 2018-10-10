@@ -69,7 +69,7 @@
 
 * Misha  [Blogpost](https://thewanderer193240104.wordpress.com/2018/10/09/the-follower-factory/)
 
-* Jose - [Blogpost](https://josemedp285.wordpress.com/2018/10/09/responding-to-the-follower-factory/)
+* Jose - [Blogpost](https://josemedp285.wordpress.com/2018/10/09/responding-to-the-follower-factory/) - [Self Portrait](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/selfportrait/selfportrait.html)
 
 * Jonny
 
