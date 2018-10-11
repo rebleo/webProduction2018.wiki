@@ -4,6 +4,8 @@
 * Responsive Web Design
 * Intro to Net Art
 
+[** Class Notes](https://github.com/rebleo/webProduction2018/blob/master/week05/week05.pdf)
+
 ##### Inspiration (net art):
 * [Rhizome - Hyper Text Narratives](https://rhizome.org/art/artbase/collections/collection-hypertext/)
 * [Dia - Web-based Art](https://diaart.org/program/exhibitions-projects/type/web-project)
@@ -29,6 +31,7 @@
 * [Mobile First](https://responsivedesign.is/strategy/page-layout/mobile-first/)
 
 #### Assignment:
+* Do: Sign up for a NY Times Account w/ yr [Hunter ID](http://www.hunter.cuny.edu/fda/faculty-matters/free-ny-times-digital-subscription)
 * Read: [Understanding Comics](https://elearning.shisu.edu.cn/pluginfile.php/68463/mod_resource/content/0/Understanding%20Comics.pdf) - Scott McCloud, 1993 - At least read [Chapters 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf)
 * Using [Responsive Web Design](https://developer.mozilla.org/de/docs/Web_Development/Mobile/Responsive_design) - Create a website inspired by the reading. Make sure the design works across multiple platforms. You should research 3 interactive CSS properties you have not yet experimented with. It doesn't have to be more than 1 page, though it can be if your idea requires. Upload it to your server and post [below](https://github.com/rebleo/webProduction2018/wiki/Week-05#student-works).
 * Start thinking about what kind of website you want to create for your midterm project. 
