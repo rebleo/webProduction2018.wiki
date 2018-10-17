@@ -1,6 +1,6 @@
 ##### Week 6 - Wednesday October 17
 * Look at Understanding Comics Sites + Reading Discussion
-* CSS - Responsive Web, Grids, Layouts
+* CSS - More Responsive Web Design, Grids, Layouts
 * Intro to Midterm
 
 
@@ -24,7 +24,7 @@
 
 ##### Assignment:
 *  Code Viewing - [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)
-
+* 
 ###### Student Works:
 * Sarah 
 
