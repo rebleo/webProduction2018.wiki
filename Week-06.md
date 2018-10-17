@@ -1,6 +1,7 @@
 ##### Week 6 - Wednesday October 17
 * Look at Understanding Comics Sites + Reading Discussion
 * CSS - More Responsive Web Design, Grids, Layouts
+* Intro to CSS Animation
 * Intro to Midterm
 
 
