@@ -20,15 +20,15 @@
 * [CSS Tricks - Getting Started w/ Grid Layout](https://css-tricks.com/getting-started-css-grid/)
 * [CSS Tricks - Complete Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [CSS Grid + Responsive Layout](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - sometimes this link doesn't load - try it a few times
-##### CSS Animation Resources:
-* [CSS Animation](https://github.com/daneden/animate.css)
+
 
 ##### Assignment:
 * Code Viewing:
   * [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)  
   * [CSS Essential Training 2](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-2/569189-2.html)
-  * [CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
 * Read - [Multiple-Device Layout Patterns](https://www.lukew.com/ff/entry.asp?1514) - Luke Wroblewski
+* Do - Creative a Midterm Project proposal, complete with concept, sitemap and wireframes. Create a slide deck and either host publicly on Google docs, or perhaps on your FM server. Post a link to your presentation below Be prepared to share and discuss it with the class next week. 
+
 ###### Student Works:
 * Sarah 
 
