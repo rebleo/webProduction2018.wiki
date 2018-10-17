@@ -5,6 +5,7 @@
 
 
 ##### Resources:
+* [Responsive Web Design Is](https://responsivedesign.is/)
 * [Exporting Images for the Web](https://helpx.adobe.com/photoshop/how-to/export-image-web.html)
 * [Example of Responsive Image Gallery](https://www.w3schools.com/css/css_image_gallery.asp)
 * [W3 CSS Flexbox](https://www.w3schools.com/css/css3_flexbox.asp)
