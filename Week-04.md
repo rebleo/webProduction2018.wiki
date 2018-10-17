@@ -73,7 +73,7 @@
 
 * Jose - [Blogpost](https://josemedp285.wordpress.com/2018/10/09/responding-to-the-follower-factory/) - [Self Portrait](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/selfportrait/selfportrait.html)
 
-* Jonny [Self-Portrait] (file:///Network/Servers/edam.hunter.cuny.edu/Volumes/Undergraduate3/UGrad_accounts4/santosj/Sites/index.html)
+* Jonny [Self-Portrait]file:///Network/Servers/edam.hunter.cuny.edu/Volumes/Undergraduate3/UGrad_accounts4/santosj/Sites/index.html
 
 * James - [Blog post](https://jthaney-medp285.tumblr.com/post/178915989022/blog-post-iii), [Website](http://fmundergrad.hunter.cuny.edu/~thaneyj/astrology/)
 * Jackson [Site](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/index.html) [Blog Post](https://jacksonvu.wordpress.com/2018/10/10/the-follower-factory/)
