@@ -1,10 +1,14 @@
 #### Week 6 - Wednesday October 17
 * Look at Understanding Comics Sites + Reading Discussion
+* CSS - Responsive Web, Grids, Layouts
 * Intro to Midterm
 
 
 ##### Resources:
 * [Exporting Images for the Web](https://helpx.adobe.com/photoshop/how-to/export-image-web.html)
+* [Example of Responsive Image Gallery](
+* [W3 CSS Flexbox](https://www.w3schools.com/css/css3_flexbox.asp)
+* [CSS Grid + Responsive Layout](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - sometimes this link doesn't load - try it a few times
 
 #### Assignment:
 *  Code Viewing - [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)
