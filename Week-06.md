@@ -2,8 +2,6 @@
 * Look at Understanding Comics Sites + Reading Discussion
 * Intro to Midterm
 
-##### Inspiration (net art):
-
 
 ##### Resources:
 
