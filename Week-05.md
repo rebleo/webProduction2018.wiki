@@ -37,7 +37,7 @@
 * Start thinking about what kind of website you want to create for your midterm project. 
 
 ###### Student Works:
-* Sarah 
+* Sarah [Responsive](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week5/responsive.html)
 
 * John
 
