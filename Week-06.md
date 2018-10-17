@@ -23,7 +23,7 @@
 
 
 ##### Assignment:
-* Extra Credit due before (+ to be discussed) Week 11 - November 21: Go to the Whitney Museum + see the exhibition, [Programmed: Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed). Document an artwork or works that struck you + write a blog post with thoughts about your experience. (The student rate is $18 or is you go after 6 on Fridays it is free.)
+* Extra Credit due before (+ to be discussed) Week 11 - November 21: Go to the Whitney Museum + see the exhibition, [Programmed: Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed). Document an artwork or works that struck you + write a blog post with thoughts about your experience. (The student rate is $18 or free if you go after 5 or 6 on a Friday.)
 * Code Viewing:
   * [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)  
   * [CSS Essential Training 2](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-2/569189-2.html)
