@@ -6,8 +6,7 @@
 ##### Resources:
 
 #### Assignment:
-*  
-
+*  Code Viewing - [CSS Essential Training - Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)
 ###### Student Works:
 * Sarah 
 
