@@ -41,7 +41,7 @@
 
 * John
 
-* Naomi 
+* Naomi [site](http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html)
 
 * Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/computer.html)
 
