@@ -61,7 +61,7 @@
 
 * Misha
 
-* Jose
+* Jose - [Responsive Site](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/interactive/interactive.html)
 
 * Jonny
 
