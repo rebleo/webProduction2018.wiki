@@ -65,6 +65,6 @@
 
 * Jonny
 
-* James 
+* James - [Responsive site](
 
 * Jackson [Interactive Site](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/responsive.html)
