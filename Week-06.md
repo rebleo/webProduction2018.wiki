@@ -31,33 +31,18 @@
 
 ###### Student Works:
 * Sarah 
-
 * John
-
 * Naomi 
-
 * Monet
-
 * Jon 
-
 * Judy 
-
 * Markus
-
 * Tabs
-
 * Irving 
-
 * Matteo 
-
 * Suhyeon 
-
 * Misha
-
 * Jose
-
 * Jonny
-
-* James 
-
-* Jackson 
+* James
+* Jackson
