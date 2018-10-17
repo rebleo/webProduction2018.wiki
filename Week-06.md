@@ -10,6 +10,7 @@
 * [W3 CSS Flexbox](https://www.w3schools.com/css/css3_flexbox.asp)
 * [MDN Grid Layout vs. Other Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Relationship_of_Grid_Layout)
 * [CSS Grid + Responsive Layout](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - sometimes this link doesn't load - try it a few times
+* [CSS Tricks - Complete Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
 #### Assignment:
 *  Code Viewing - [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)
