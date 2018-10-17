@@ -25,7 +25,7 @@
 
 ##### Assignment:
 *  Code Viewing - [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)
-* 
+* Read - [Multiple-Device Layout Patterns](https://www.lukew.com/ff/entry.asp?1514) - Luke Wroblewski
 ###### Student Works:
 * Sarah 
 
