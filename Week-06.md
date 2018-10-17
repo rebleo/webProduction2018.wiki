@@ -29,7 +29,7 @@
 * Read - [Multiple-Device Layout Patterns](https://www.lukew.com/ff/entry.asp?1514) - Luke Wroblewski
 * Do - Creative a Midterm Project proposal, complete with concept, sitemap and wireframes. Create a slide deck and either host publicly on Google docs, or perhaps on your FM server. Post a link to your presentation below Be prepared to share and discuss it with the class next week. 
 
-###### Student Works:
+###### Midterm Project Proposals:
 * Sarah 
 * John
 * Naomi 
