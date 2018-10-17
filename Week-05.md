@@ -47,7 +47,7 @@
 
 * Jon 
 
-* Judy 
+* Judy [Interactive site](http://fmundergrad.hunter.cuny.edu/~luj/self_portrait/week05.html)
 
 * Markus
 
