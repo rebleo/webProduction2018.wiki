@@ -43,7 +43,7 @@
 
 * Naomi 
 
-* Monet
+* Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/computer.html)
 
 * Jon 
 
