@@ -24,7 +24,7 @@
 * [CSS Animation](https://github.com/daneden/animate.css)
 
 ##### Assignment:
-*  Code Viewing:
+* Code Viewing:
   * [CSS Essential Training - 4 Layouts](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html)  
   * [CSS Essential Training 2](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-2/569189-2.html)
   * [CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
