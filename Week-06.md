@@ -4,6 +4,7 @@
 * Intro to CSS Animation
 * Intro to Midterm
 
+[** Class Notes](https://github.com/rebleo/webProduction2018/blob/master/week06/Week06.pdf) + [MIDTERM PROMPT](https://github.com/rebleo/webProduction2018/blob/master/week06/midterm.pdf)
 
 ##### RWD Resources:
 * [Responsive Web Design Is](https://responsivedesign.is/)
