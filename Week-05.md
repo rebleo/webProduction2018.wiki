@@ -39,7 +39,7 @@
 ###### Student Works:
 * Sarah [Responsive](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week5/responsive.html)
 
-* John [blog](http://fmundergrad.hunter.cuny.edu/~donohuej/medp285/week5/)
+* John
 
 * Naomi [site](http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html)
 
@@ -49,7 +49,7 @@
 
 * Judy [Interactive site](http://fmundergrad.hunter.cuny.edu/~luj/self_portrait/week05.html)
 
-* Markus
+* Markus [Interactive site] (http://fmundergrad.hunter.cuny.edu/~martinezm/CPU/index.html)
 
 * Tabs [Responsive Site](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/indexr.html)
 
@@ -59,12 +59,12 @@
 
 * Suhyeon [Interactive site](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/WEEK5/index.html)
 
-* Misha - [Interactive site](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/responsive/index.html)
+* Misha
 
 * Jose - [Responsive Site](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/interactive/interactive.html)
 
 * Jonny
 
-* James - [Responsive site](http://fmundergrad.hunter.cuny.edu/~thaneyj/spongebob/index.html)
+* James 
 
 * Jackson [Interactive Site](http://fmundergrad.hunter.cuny.edu/~vuj/medp285/responsive.html)
