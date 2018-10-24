@@ -38,7 +38,7 @@
 * Monet - [Slidedeck](https://docs.google.com/presentation/d/1MjZcHY62w1u8jQTU8Du7NiYwiqQvwnw-IVPRMsnPN3U/edit?usp=sharing)
 * Jon 
 * Judy [Slidedeck](https://docs.google.com/presentation/d/12xuiUV_daO66kBxDmSVu9WYNYwnzjL3S1zmlmTQ27I0/edit?usp=sharing)
-* Markus
+* Markus[Slidedeck](https://docs.google.com/presentation/d/1CW_FT6mwds_UErTYWmlTDwM5ajlVhZsn4h06YgNStiw/edit?usp=sharing)
 * Tabs [Slidedeck](https://prezi.com/view/oUU3OKqj9Sfx0pUDMIpX/)
 * Irving [Slidedeck](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/midterm/proposal.html)
 * Matteo [Slidedeck](https://docs.google.com/presentation/d/1b-Ht2yRMOEVOauahNBG4OrlrnhB0gPmXisRIawpl454/edit#slide=id.p)
