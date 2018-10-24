@@ -35,7 +35,7 @@
 * Sarah [Slidedeck](https://docs.google.com/presentation/d/1x9dYKSpaNloakwy-d84l3v7RhOSi48_ddZ3d1S-G0rw/edit?usp=sharing)
 * John
 * Naomi 
-* Monet - [Slidedeck] (https://docs.google.com/presentation/d/1MjZcHY62w1u8jQTU8Du7NiYwiqQvwnw-IVPRMsnPN3U/edit?usp=sharing)
+* Monet - [Slidedeck](https://docs.google.com/presentation/d/1MjZcHY62w1u8jQTU8Du7NiYwiqQvwnw-IVPRMsnPN3U/edit?usp=sharing)
 * Jon 
 * Judy 
 * Markus
