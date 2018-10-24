@@ -44,7 +44,7 @@
 * Matteo [Slidedeck](https://docs.google.com/presentation/d/1b-Ht2yRMOEVOauahNBG4OrlrnhB0gPmXisRIawpl454/edit#slide=id.p)
 * Suhyeon [Slidedeck](https://docs.google.com/presentation/d/1_OF3ntTzRb_Ii0_7A8hyFVSLI8dIFePLjSwn-S4n_1Q/edit?usp=sharing)
 * Misha - [Slidedeck](https://docs.google.com/presentation/d/1hK3XE-pmPHw0POkEQKqgrnPinIw_4FpQYCPoaXyuhcw/edit?usp=sharing)
-* Jose
+* Jose - [Slidedeck](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/proposal/index.html)
 * Jonny
 * James - [Slidedeck](https://docs.google.com/presentation/d/1GG59Ip1mpqTyDU-_GQtaZGHMQAWYuzppALQIEvDNC18/edit?usp=sharing)
 * Jackson[Slidedeck](https://docs.google.com/presentation/d/1W2BJIlKvjXzlZXxTgkK34NqxrmlFNuoDcVWkSwQy_NY/edit?usp=sharing)
