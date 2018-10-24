@@ -39,7 +39,7 @@
 * Jon 
 * Judy [Slidedeck](https://docs.google.com/presentation/d/12xuiUV_daO66kBxDmSVu9WYNYwnzjL3S1zmlmTQ27I0/edit?usp=sharing)
 * Markus[Slidedeck](https://docs.google.com/presentation/d/1CW_FT6mwds_UErTYWmlTDwM5ajlVhZsn4h06YgNStiw/edit?usp=sharing)
-* Tabs [Slidedeck](https://prezi.com/view/oUU3OKqj9Sfx0pUDMIpX/)
+* Tabs [Slidedeck](https://docs.google.com/presentation/d/1hnKQrLCWdjpCgS6m_-i2OyRxmsy9gsfJpcpVbXMICgE/edit?usp=sharing)
 * Irving [Slidedeck](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/midterm/proposal.html)
 * Matteo [Slidedeck](https://docs.google.com/presentation/d/1b-Ht2yRMOEVOauahNBG4OrlrnhB0gPmXisRIawpl454/edit#slide=id.p)
 * Suhyeon [Slidedeck](https://docs.google.com/presentation/d/1_OF3ntTzRb_Ii0_7A8hyFVSLI8dIFePLjSwn-S4n_1Q/edit?usp=sharing)
