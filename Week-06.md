@@ -39,7 +39,7 @@
 * Jon 
 * Judy [Slidedeck](https://docs.google.com/presentation/d/12xuiUV_daO66kBxDmSVu9WYNYwnzjL3S1zmlmTQ27I0/edit?usp=sharing)
 * Markus
-* Tabs
+* Tabs [Slidedeck](https://prezi.com/view/oUU3OKqj9Sfx0pUDMIpX/)
 * Irving 
 * Matteo 
 * Suhyeon [Slidedeck](https://docs.google.com/presentation/d/1_OF3ntTzRb_Ii0_7A8hyFVSLI8dIFePLjSwn-S4n_1Q/edit?usp=sharing)
