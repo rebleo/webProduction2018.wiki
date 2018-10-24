@@ -1,4 +1,4 @@
-##### Week 7 - Wednesday October 21
+##### Week 7 - Wednesday October 24
 * Midterm Project Proposals
 * CSS - Animation
 * Midterm Code Studio
