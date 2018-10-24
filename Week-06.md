@@ -34,7 +34,7 @@
 ###### Midterm Project Proposals:
 * Sarah [Slidedeck](https://docs.google.com/presentation/d/1x9dYKSpaNloakwy-d84l3v7RhOSi48_ddZ3d1S-G0rw/edit?usp=sharing)
 * John
-* Naomi [Slidedeck] (https://docs.google.com/presentation/d/1C8tWQoPOvwbFrROSt4X6FWD7SMsr4SBAG38kUuTzmoA/edit#slide=id.p)
+* Naomi [Slidedeck](https://docs.google.com/presentation/d/1C8tWQoPOvwbFrROSt4X6FWD7SMsr4SBAG38kUuTzmoA/edit#slide=id.p)
 * Monet - [Slidedeck](https://docs.google.com/presentation/d/1MjZcHY62w1u8jQTU8Du7NiYwiqQvwnw-IVPRMsnPN3U/edit?usp=sharing)
 * Jon 
 * Judy [Slidedeck](https://docs.google.com/presentation/d/12xuiUV_daO66kBxDmSVu9WYNYwnzjL3S1zmlmTQ27I0/edit?usp=sharing)
