@@ -32,7 +32,7 @@
 * Do - Creative a Midterm Project proposal, complete with concept, sitemap and wireframes. Considering you have two weeks to create your midterm please include include any code (you have written or wish to implement), screenshots of works in process or even include a link to a working prototype in your proposal. Create a slide deck and either host publicly on Google docs (or something similar) or perhaps on your FM server. [Post a link to your presentation below.](https://github.com/rebleo/webProduction2018/wiki/Week-06#midterm-project-proposals) Be prepared to share and discuss your midterm with the class next week. * The Midterm is both the project + critique on the 31st AS WELL AS the project proposal and process that leads to the final outcome.
 
 ###### Midterm Project Proposals:
-* Sarah 
+* Sarah [Slidedeck](https://docs.google.com/presentation/d/1x9dYKSpaNloakwy-d84l3v7RhOSi48_ddZ3d1S-G0rw/edit?usp=sharing)
 * John
 * Naomi 
 * Monet
