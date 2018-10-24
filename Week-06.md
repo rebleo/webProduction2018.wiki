@@ -37,7 +37,7 @@
 * Naomi 
 * Monet - [Slidedeck](https://docs.google.com/presentation/d/1MjZcHY62w1u8jQTU8Du7NiYwiqQvwnw-IVPRMsnPN3U/edit?usp=sharing)
 * Jon 
-* Judy 
+* Judy [Slidedeck](https://docs.google.com/presentation/d/12xuiUV_daO66kBxDmSVu9WYNYwnzjL3S1zmlmTQ27I0/edit?usp=sharing)
 * Markus
 * Tabs
 * Irving 
