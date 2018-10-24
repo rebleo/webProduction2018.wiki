@@ -43,7 +43,7 @@
 * Irving 
 * Matteo 
 * Suhyeon 
-* Misha
+* Misha - [Slidedeck](https://docs.google.com/presentation/d/1hK3XE-pmPHw0POkEQKqgrnPinIw_4FpQYCPoaXyuhcw/edit?usp=sharing)
 * Jose
 * Jonny
 * James - [Slidedeck](https://docs.google.com/presentation/d/1GG59Ip1mpqTyDU-_GQtaZGHMQAWYuzppALQIEvDNC18/edit?usp=sharing)
