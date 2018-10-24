@@ -42,7 +42,7 @@
 * Tabs
 * Irving 
 * Matteo 
-* Suhyeon 
+* Suhyeon [Slidedeck](https://docs.google.com/presentation/d/1_OF3ntTzRb_Ii0_7A8hyFVSLI8dIFePLjSwn-S4n_1Q/edit?usp=sharing)
 * Misha - [Slidedeck](https://docs.google.com/presentation/d/1hK3XE-pmPHw0POkEQKqgrnPinIw_4FpQYCPoaXyuhcw/edit?usp=sharing)
 * Jose
 * Jonny
