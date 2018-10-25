@@ -39,7 +39,7 @@
 ###### Student Works:
 * Sarah [Responsive](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week5/responsive.html)
 
-* John
+* John [responsive ](http://fmundergrad.hunter.cuny.edu/~donohuej/medp285/week5/)
 
 * Naomi [site](http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html)
 
