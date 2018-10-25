@@ -34,14 +34,14 @@
 ###### Midterm Project Proposals:
 * Sarah [Slidedeck](https://docs.google.com/presentation/d/1x9dYKSpaNloakwy-d84l3v7RhOSi48_ddZ3d1S-G0rw/edit?usp=sharing)
 * John [Slidedeck](https://docs.google.com/presentation/d/1zEGGTv41EieGb2vpEmCejGSj6VdJjFS31_-CTUdHBdY/edit?usp=sharing)
-* Naomi [Slidedeck](https://docs.google.com/presentation/d/1C8tWQoPOvwbFrROSt4X6FWD7SMsr4SBAG38kUuTzmoA/edit?usp=sharing)
+* Naomi [Slidedeck](https://docs.google.com/presentation/d/1C8tWQoPOvwbFrROSt4X6FWD7SMsr4SBAG38kUuTzmoA/edit#slide=id.p)
 * Monet - [Slidedeck](https://docs.google.com/presentation/d/1MjZcHY62w1u8jQTU8Du7NiYwiqQvwnw-IVPRMsnPN3U/edit?usp=sharing)
 * Jon 
 * Judy [Slidedeck](https://docs.google.com/presentation/d/12xuiUV_daO66kBxDmSVu9WYNYwnzjL3S1zmlmTQ27I0/edit?usp=sharing)
 * Markus[Slidedeck](https://docs.google.com/presentation/d/1CW_FT6mwds_UErTYWmlTDwM5ajlVhZsn4h06YgNStiw/edit?usp=sharing)
 * Tabs [Slidedeck](https://docs.google.com/presentation/d/1hnKQrLCWdjpCgS6m_-i2OyRxmsy9gsfJpcpVbXMICgE/edit?usp=sharing)
 * Irving [Slidedeck](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/midterm/proposal.html)
-* Matteo [Slidedeck](https://docs.google.com/presentation/d/1b-Ht2yRMOEVOauahNBG4OrlrnhB0gPmXisRIawpl454/edit#slide=id.p)
+* Matteo [Slidedeck](https://docs.google.com/presentation/d/1b-Ht2yRMOEVOauahNBG4OrlrnhB0gPmXisRIawpl454/edit?usp=sharing)
 * Suhyeon [Slidedeck](https://docs.google.com/presentation/d/1_OF3ntTzRb_Ii0_7A8hyFVSLI8dIFePLjSwn-S4n_1Q/edit?usp=sharing)
 * Misha - [Slidedeck](https://docs.google.com/presentation/d/1hK3XE-pmPHw0POkEQKqgrnPinIw_4FpQYCPoaXyuhcw/edit?usp=sharing)
 * Jose - [Slidedeck](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/proposal/index.html)
