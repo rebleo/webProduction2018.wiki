@@ -1,7 +1,7 @@
 ##### Week 7 - Wednesday October 24
 * Midterm Project Proposals
 * CSS - Animation
-* Midterm Code Studio
+
 
 ##### Resources:
 * [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
