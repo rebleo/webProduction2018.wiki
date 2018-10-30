@@ -35,7 +35,7 @@
 * Monet - [Blog Entry](https://monetmedp28500.wordpress.com/2018/09/09/blog-post-1-ways-of-seeing-by-john-berger/)
 
 
-* Jon
+* Jon - [Blog Entry](https://jonjwebprod.wordpress.com/2018/10/30/post-1-understanding-a-photograph/)
 
 * Judy - [Blog Entry](https://judy20182019.wordpress.com/2018/09/11/understanding-a-photograph-john-berger-hw1/) [Slide Show](http://fmundergrad.hunter.cuny.edu/~luj/medp150/week_1.html)
 
