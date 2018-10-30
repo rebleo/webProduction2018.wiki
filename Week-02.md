@@ -36,7 +36,7 @@
 * Naomi [Blog 2] https://nayomay0412.wixsite.com/website
 * Aaron
 * Monet [My Blog Post](https://monetmedp28500.wordpress.com) [Code](http://fmundergrad.hunter.cuny.edu/~hicksm/site%201.html) 
-* Jon
+* Jon - [Blog Post 2](https://jonjwebprod.wordpress.com/2018/10/30/post-2-as-we-may-think-long-live-the-web/)
 * Judy- [Web page](http://fmundergrad.hunter.cuny.edu/~luj/medp150/wp_week2.html) + [Blog 2](https://wordpress.com/post/judy20182019.wordpress.com/4)
 * Markus
 * Tabs - [Blog Post](https://tabs0mm.wordpress.com/2018/09/25/long-live-the-web-as-we-may-think/) + [Code](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
