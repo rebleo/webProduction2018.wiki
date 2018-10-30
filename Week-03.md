@@ -44,7 +44,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * John [Blog](jdonohue134971982.wordpress.com/2018/09/26/article-response/) [wireframe](https://jdonohue134971982.wordpress.com/2018/10/03/20/)
 * Naomi https://naomimgarcia.blogspot.com/2018/10/hw-oct-3rd.html https://naomimgarcia.blogspot.com/2018/10/blog-for-oct-3rd.html
 * Monet [Blog Post](https://monetmedp28500.wordpress.com/)the webpage and sitemap is here!! [Website] (http://fmundergrad.hunter.cuny.edu/~hicksm) the descriptions are here!
-* Jon
+* Jon - [BP #3](https://jonjwebprod.wordpress.com/2018/10/30/post-3-who-controls-your-data/)
 * Judy [Blog Post](https://judy20182019.wordpress.com/2018/10/03/week-3/) , [Wire Frame](https://judy20182019.wordpress.com/2018/10/03/wire-frame/)
 * Markus [Blog Post](https://markusmartinez.wordpress.com/blog/)
 * Tabs [Blog Post](https://tabs0mm.wordpress.com/2018/10/03/big-brother-of-data/) - [Wire Frame](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/sketch.html)
