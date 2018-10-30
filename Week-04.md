@@ -54,7 +54,7 @@
 
 * Monet [site](http://fmundergrad.hunter.cuny.edu/~hicksm/frontend.html) [blog](https://monetmedp28500.wordpress.com/2018/10/10/blog-post-4/)
 
-* Jon 
+* Jon [Blog](https://jonjwebprod.wordpress.com/2018/10/30/post-4-the-follower-factory/)
 
 * Judy [Self Portrait](http://fmundergrad.hunter.cuny.edu/~luj/self_portrait/) + [Blog Post](judy20182019.wordpress.com/2018/10/10/the-following-factory/)
 
