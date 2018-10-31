@@ -5,7 +5,7 @@
 * John[Midterm](http://fmundergrad.hunter.cuny.edu/~donohuej/MEDP285/midterm/index.html)
 * Naomi 
 * Monet -[Midterm](http://fmundergrad.hunter.cuny.edu/~hicksm/intropage.html)
-* Jon 
+* Jon  - [Midterm](http://fmundergrad.hunter.cuny.edu/~johnsonj/midterm285site/index.html)
 * Judy - [Midterm](http://fmundergrad.hunter.cuny.edu/~luj/midterm2018/index.html)
 * Markus
 * Tabs - [Midterm](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
