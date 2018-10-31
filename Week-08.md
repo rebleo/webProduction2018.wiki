@@ -6,7 +6,7 @@
 * Naomi 
 * Monet
 * Jon 
-* Judy 
+* Judy - [Midterm](http://fmundergrad.hunter.cuny.edu/~luj/midterm2018/index.html)
 * Markus
 * Tabs
 * Irving 
