@@ -4,7 +4,7 @@
 * Sarah 
 * John
 * Naomi 
-* Monet
+* Monet -[Midterm](http://fmundergrad.hunter.cuny.edu/~hicksm/intropage.html)
 * Jon 
 * Judy - [Midterm](http://fmundergrad.hunter.cuny.edu/~luj/midterm2018/index.html)
 * Markus
