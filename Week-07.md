@@ -8,3 +8,5 @@
 * [Daneden's Animation Repo](https://github.com/daneden/animate.css)
 * [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
 
+#### Assignment:
+Finish your midterm projects. Post a link [here.](https://github.com/rebleo/webProduction2018/wiki/Week-08)
