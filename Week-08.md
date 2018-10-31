@@ -10,7 +10,7 @@
 * Markus
 * Tabs
 * Irving - [Midterm](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/midterm/homepage.html)
-* Matteo [Midterm](http://fmundergrad.hunter.cuny.edu/~mulem/websites/MidtermHomepage.html
+* Matteo [Midterm](http://fmundergrad.hunter.cuny.edu/~mulem/websites/MidtermHomepage.html)
 * Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/index.html)
 * Misha - [Midterm](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/narrative/index.html)
 * Jose - [Midterm](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/midterm/index.html)
