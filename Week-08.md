@@ -12,7 +12,7 @@
 * Irving 
 * Matteo 
 * Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/index.html)
-* Misha
+* Misha - [Midterm](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/narrative/index.html)
 * Jose
 * Jonny
 * James
