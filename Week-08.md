@@ -8,7 +8,7 @@
 * Jon 
 * Judy - [Midterm](http://fmundergrad.hunter.cuny.edu/~luj/midterm2018/index.html)
 * Markus
-* Tabs
+* Tabs - [Midterm](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
 * Irving - [Midterm](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/midterm/homepage.html)
 * Matteo [Midterm](http://fmundergrad.hunter.cuny.edu/~mulem/websites/MidtermHomepage.html)
 * Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/index.html)
