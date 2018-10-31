@@ -11,12 +11,11 @@
 * Tabs
 * Irving 
 * Matteo 
-* Suhyeon 
+* Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/main.html)
 * Misha
 * Jose
 * Jonny
 * James
 * Jackson
-
 
 
