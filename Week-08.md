@@ -7,7 +7,7 @@
 * Monet -[Midterm](http://fmundergrad.hunter.cuny.edu/~hicksm/intropage.html)
 * Jon  - [Midterm](http://fmundergrad.hunter.cuny.edu/~johnsonj/midterm285site/index.html)
 * Judy - [Midterm](http://fmundergrad.hunter.cuny.edu/~luj/midterm2018/index.html)
-* Markus
+* Markus -[Midterm](http://fmundergrad.hunter.cuny.edu/~martinezm/Midterm/sub.html)
 * Tabs - [Midterm](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/index.html)
 * Irving - [Midterm](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/midterm/homepage.html)
 * Matteo [Midterm](http://fmundergrad.hunter.cuny.edu/~mulem/websites/MidtermHomepage.html)
@@ -17,5 +17,4 @@
 * Jonny [Midterm](http://fmundergrad.hunter.cuny.edu/~santosj/HomePage/index.html)
 * James - [Midterm](http://fmundergrad.hunter.cuny.edu/~thaneyj/mariahcarey/loading.html)
 * Jackson [Midterm](http://fmundergrad.hunter.cuny.edu/~vuj/midterm/index.html)
-
 
