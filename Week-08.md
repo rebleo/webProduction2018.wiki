@@ -2,7 +2,7 @@
 
 ##### Midterm Projects:
 * Sarah 
-* John
+* John[Midterm](http://fmundergrad.hunter.cuny.edu/~donohuej/MEDP285/midterm/index.html)
 * Naomi 
 * Monet -[Midterm](http://fmundergrad.hunter.cuny.edu/~hicksm/intropage.html)
 * Jon 
