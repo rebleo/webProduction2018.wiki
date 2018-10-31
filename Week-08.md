@@ -16,6 +16,6 @@
 * Jose - [Midterm](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/midterm/index.html)
 * Jonny [Midterm](http://fmundergrad.hunter.cuny.edu/~santosj/HomePage/index.html)
 * James
-* Jackson
+* Jackson [Midterm](http://fmundergrad.hunter.cuny.edu/~vuj/midterm/index.html)
 
 
