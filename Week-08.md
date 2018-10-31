@@ -11,7 +11,7 @@
 * Tabs
 * Irving 
 * Matteo 
-* Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/main.html)
+* Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/index.html)
 * Misha
 * Jose
 * Jonny
