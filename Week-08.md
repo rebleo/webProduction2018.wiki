@@ -13,7 +13,7 @@
 * Matteo 
 * Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/index.html)
 * Misha - [Midterm](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/narrative/index.html)
-* Jose
+* Jose - [Midterm](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/midterm/index.html)
 * Jonny
 * James
 * Jackson
