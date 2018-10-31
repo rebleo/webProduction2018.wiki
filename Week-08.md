@@ -1,7 +1,7 @@
 ##### Week 8 - Wednesday October 31
 
 ##### Midterm Projects:
-* Sarah 
+* Sarah [Midterm]{http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week7/morocco.html}
 * John[Midterm](http://fmundergrad.hunter.cuny.edu/~donohuej/MEDP285/midterm/index.html)
 * Naomi 
 * Monet -[Midterm](http://fmundergrad.hunter.cuny.edu/~hicksm/intropage.html)
