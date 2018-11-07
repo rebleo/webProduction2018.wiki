@@ -2,8 +2,6 @@
 * A bit more CSS Animation
 * Intro to JavaScript
 
-##### JS Resources:
-
 ##### CSS + Animation Resources: (Please feel free to add to this!)
 * [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
 * [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
@@ -15,7 +13,11 @@
 * [CSS Shake](https://github.com/elrumordelaluz/csshake)
 * [Bounce.js](https://github.com/tictail/bounce.js)
 * [Anime.js](https://github.com/juliangarnier/anime)
-
+##### JS Resources:
+* [MDN JS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+* [Code Academy](https://www.codecademy.com/learn/introduction-to-javascript)
+* [EcmaScript 6 - const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+* [why var, let or const](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * Do: Create a responsive webpage using CSS transition + animation properties. Post a link to your [work below]
