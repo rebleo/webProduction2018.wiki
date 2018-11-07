@@ -1,6 +1,7 @@
 ##### Week 9 - Wednesday November 7
 * A bit more CSS Animation
 * Intro to JavaScript
+* Code Studio
 
 ##### CSS + Animation Resources: 
 * [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
