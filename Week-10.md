@@ -1,1 +1,9 @@
 ##### Week 10 - Wednesday October 14
+
+##### Coding Rainbow Tutorials:
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.5 - Code Errors](https://www.youtube.com/watch?v=LuGsp5KeJMM), 7 min
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.6 - Code Comments](https://www.youtube.com/watch?v=xJcrPJuem5Q), 6 min
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 2.1 - Variables 1](https://www.youtube.com/watch?v=RnS0YNuLfQQ), 12 min
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 2.2 - Variables 2](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 12 min
+* [Dan Shiffman - Intro to Programming w/ p5.js Chapter 2.3 - Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 9 min
