@@ -11,6 +11,10 @@
 * [MDN @keyframes at-rule](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 * [Daneden's Animation Repo](https://github.com/daneden/animate.css)
 * [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
+* [Animate.css](https://daneden.github.io/animate.css/)
+* [CSS Shake](https://github.com/elrumordelaluz/csshake)
+* [Bounce.js](https://github.com/tictail/bounce.js)
+* [Anime.js](https://github.com/juliangarnier/anime)
 
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
