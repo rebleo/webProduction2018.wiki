@@ -1,9 +1,17 @@
 ##### Week 9 - Wednesday November 7
 * A bit more CSS Animation
 
-##### Resources:
+##### JS Resources:
 
-#### Assignment:
+##### CSS + Animation Resources: (Please feel free to add to this!)
+* [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
+* [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
+* [MDN's Using CSS Animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
+* [MDN @keyframes at-rule](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
+* [Daneden's Animation Repo](https://github.com/daneden/animate.css)
+* [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
+
+##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * Do: Create a responsive webpage using CSS transition + animation properties. Post a link to your [work below]
 * Watch: 
