@@ -1,5 +1,5 @@
 ##### Week 9 - Wednesday November 7
-* 
+* A bit more CSS Animation
 
 ##### Resources:
 
