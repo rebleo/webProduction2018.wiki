@@ -32,4 +32,4 @@
 
 ##### Student Work:
 * Rebecca - [my great responsive page](https://github.com/rebleo/webProduction2018) + [my great p5 sketch](https://editor.p5js.org)
-*Tabs - [Motion page](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/motion.html) + [p5 Sketch](https://editor.p5js.org/tabs_mm/sketches/rJ28njOpm)
+* Tabs - [Motion page](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/motion.html) + [p5 Sketch](https://editor.p5js.org/tabs_mm/sketches/rJ28njOpm)
