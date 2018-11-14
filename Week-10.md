@@ -5,6 +5,10 @@
 * Code Studio (?)
 
 ##### JS Resources:
+* [MDN JS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+* [Code Academy](https://www.codecademy.com/learn/introduction-to-javascript)
+* [EcmaScript 6 - const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+* [why var, let or const](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)
 * [MDN Event Listener Method](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 * [w3 Event Listener Method](https://www.w3schools.com/js/js_htmldom_eventlistener.asp)
 
