@@ -4,6 +4,9 @@
 * Intro to JS w/ Web Dev Workflow
 * Code Studio (?)
 
+##### JS Resources:
+* [MDN Event Listeners](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
+
 ##### Coding Rainbow Tutorials:
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.5 - Code Errors](https://www.youtube.com/watch?v=LuGsp5KeJMM), 7 min
