@@ -39,3 +39,4 @@
 * James -  [p5.js page](https://editor.p5js.org/jthaney01/sketches/BkIkThYa7), [motion page](http://fmundergrad.hunter.cuny.edu/~thaneyj/anim/index.html)
 * Sarah - [p5.js](https://editor.p5js.org/sarahboux/sketches/SJf7Lg9pX)
 * Irving - [p5.js](https://editor.p5js.org/IrvMonroy/sketches/BJaD3ecp7)
+* Jose - [Motion Page](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/animate.html)
