@@ -37,3 +37,4 @@
 * Suhyeon - [p5.js page](https://editor.p5js.org/ringoringo727/sketches/HyhgfJ9aX)
 * Naomi - [p5.js page](https://editor.p5js.org/Ndollaz12/sketches/S1Rg1g5pm)
 * James -  [p5.js page](https://editor.p5js.org/jthaney01/sketches/BkIkThYa7), [motion page](http://fmundergrad.hunter.cuny.edu/~thaneyj/anim/index.html)
+* Sarah - [p5.js](https://editor.p5js.org/junemoon/sketches/B1HZY-IpX)
