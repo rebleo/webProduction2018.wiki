@@ -38,7 +38,7 @@
 * Naomi - [p5.js page](https://editor.p5js.org/Ndollaz12/sketches/S1Rg1g5pm)
 * James -  [p5.js page](https://editor.p5js.org/jthaney01/sketches/BkIkThYa7), [motion page](http://fmundergrad.hunter.cuny.edu/~thaneyj/anim/index.html)
 * Sarah - [p5.js](https://editor.p5js.org/sarahboux/sketches/SJf7Lg9pX)
-* Irving - [p5.js](https://editor.p5js.org/IrvMonroy/sketches/BJaD3ecp7)
+* Irving - [p5.js](https://editor.p5js.org/IrvMonroy/sketches/BJaD3ecp7) + [Motion Page](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/motion.html)
 * Jose - [Motion Page](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/animate.html)
 * Judy - [p5.js page](https://editor.p5js.org/judy_web/sketches/SkmwZgcam)
 * Matteo - [p5.js page](https://editor.p5js.org/mtot96/sketches/H1iJOW567)
