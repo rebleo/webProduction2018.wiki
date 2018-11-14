@@ -1,7 +1,8 @@
 ##### Week 10 - Wednesday October 14
 * Go Over HW
 * Intro to JavaScript
-* Code Studio
+* Intro to JS w/ Web Dev Workflow
+* Code Studio (?)
 
 ##### Coding Rainbow Tutorials:
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
@@ -12,4 +13,4 @@
 * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 2.3 - Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 9 min
 
 ##### Assignment:
-* Create a **separate JS file** + add interactive JS to a web page you've already started making.
+* Create a **separate JS file** + add interactive JS to a web page you've already started making. Make at least one variable + one event listener. 
