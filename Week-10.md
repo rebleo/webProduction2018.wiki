@@ -12,3 +12,4 @@
 * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 2.3 - Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 9 min
 
 ##### Assignment:
+* Create a **separate JS file** + add interactive JS to a web page you've already started making.
