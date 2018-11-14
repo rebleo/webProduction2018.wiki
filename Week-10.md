@@ -5,7 +5,8 @@
 * Code Studio (?)
 
 ##### JS Resources:
-* [MDN Event Listeners](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
+* [MDN Event Listener Method](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
+* [w3 Event Listener Method](https://www.w3schools.com/js/js_htmldom_eventlistener.asp)
 
 ##### Coding Rainbow Tutorials:
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
