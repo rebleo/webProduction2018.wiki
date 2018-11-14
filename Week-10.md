@@ -17,7 +17,7 @@
 * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 2.3 - Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 9 min
 
 ##### Assignment:
-* Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005. Write a blog post of 1-3 paragraphs in response to this reading and your experiences with the technologies it discusses
+* Read: Tim O'Reily's - [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html), 2005 + [Web Squared], 2009(https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) Write a blog post of 1-3 paragraphs in response to this reading and your experiences with the technologies it discusses. [Post a link](https://github.com/rebleo/webProduction2018/wiki/Week-10#student-work) to the wiki by noon the day of class so I have time to read them before class.
 * Create a **separate JS file** + add interactive JS to a web page you've already started making. Make at least one variable + one event listener. Post a link to your [code below](https://github.com/rebleo/webProduction2018/wiki/Week-10#student-work).
 
 ##### Student Work:
