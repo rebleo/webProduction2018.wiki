@@ -14,7 +14,7 @@
 * Suhyeon - [Midterm](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/MID/index.html)
 * Misha - [Midterm](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/narrative/index.html)
 * Jose - [Midterm](http://fmundergrad.hunter.cuny.edu/~salazarj/medp285/midterm/index.html)
-* Jonny [Midterm](http://fmundergrad.hunter.cuny.edu/~santosj/HomePage/index.html)
+* Jonny [Midterm](http://fmundergrad.hunter.cuny.edu/~santosj/midterm/index.html)
 * James - [Midterm](http://fmundergrad.hunter.cuny.edu/~thaneyj/mariahcarey/loading.html)
 * Jackson [Midterm](http://fmundergrad.hunter.cuny.edu/~vuj/midterm/index.html)
 
