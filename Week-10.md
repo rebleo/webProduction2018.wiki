@@ -1,11 +1,11 @@
 ##### Week 10 - Wednesday November 14
 * Go Over HW
 * Intro to JavaScript
+* Operators, Arrays + For Loops in JS
 * Intro to JS w/ Web Dev Workflow
 * Intro to JS libraries
 * Intro to [p5.js](https://p5js.org/)
 * Intro to [jQuery](https://jquery.com/download/)
-* Operators, Arrays + For Loops in JS
 
 ##### JS Resources:
 * [MDN JS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
