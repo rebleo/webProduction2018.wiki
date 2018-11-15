@@ -44,4 +44,4 @@
 * Matteo - [p5.js page](https://editor.p5js.org/mtot96/sketches/H1iJOW567)
 * Jonny [Animation page](http://fmundergrad.hunter.cuny.edu/~santosj/Sites/Animation/animationsite.html)
 * Jackson [p5](https://editor.p5js.org/jackson10467/sketches/SyWjHG56Q)
-* John - [p5.js ](https://editor.p5js.org/jdonohue26/full/ry3u14cTm)
+* John - [p5.js](https://editor.p5js.org/jdonohue26/sketches/ry3u14cTm)
