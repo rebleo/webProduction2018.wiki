@@ -31,3 +31,4 @@
 * Monet - [Blog Post](monetmedp28500.wordpress.com)
 * Sarah - [Blog](https://boux285.tumblr.com/post/180331363884/blog-5)
 * James - [Blog](https://jthaney-medp285.tumblr.com/post/180333653382/blog-post-iv)
+* Judy - [Blog](https://judy20182019.wordpress.com/2018/11/21/web-2-0/)
