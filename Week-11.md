@@ -33,4 +33,3 @@
   * [three.js documenation](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene)
 * [AR.js](https://aframe.io/blog/arjs/) - built on top of three.js - easier way to make 3D graphic things
 * [Bootstrap.js](https://getbootstrap.com/) - for making responsive, grid like websites
-* [node.js](https://nodejs.org/en/)
