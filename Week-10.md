@@ -36,4 +36,4 @@
 * Misha - [Blog](https://thewanderer193240104.wordpress.com/2018/11/21/the-world-of-web-2-0/) - [Site](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/responsive1/index.html)
 * Jackson [Blog](https://jacksonvu.wordpress.com/2018/11/21/what-is-web-2-0-response/)
 * Jonny - [Blog](https://jonnysantoswebproduction.blogspot.com/2018/11/what-is-web-20.html)
-* Matteo - [Blog](matteosjournal.wordpress.com/2018/11/21/web-production-i-blog-post-week-10/) - [Site](http://fmundergrad.hunter.cuny.edu/~mulem/websites/selfportrait.html)
+* Matteo - [Blog](https://wordpress.com/post/matteosjournal.wordpress.com/62) - [Site](http://fmundergrad.hunter.cuny.edu/~mulem/websites/selfportrait.html)
