@@ -3,6 +3,7 @@
 * Review [p5.js](https://p5js.org/)
 * Arrays + For Loops in JS
 * Images, Video + the DOM in p5.js
+* Code Studio 💻🖥📸
 
 ##### Coding Rainbow:
 * Learning to code w/ p5.js: [Chapters 1 - 7 Playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
