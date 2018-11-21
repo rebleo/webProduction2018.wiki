@@ -34,3 +34,4 @@
 * Monet - [Blog](https://monetmedp28500.wordpress.com)
 * Suhyeon - [Blog](https://ringo727.wordpress.com)
 * Misha - [Blog](https://thewanderer193240104.wordpress.com/2018/11/21/the-world-of-web-2-0/)
+* Jackson [Blog](https://jacksonvu.wordpress.com/2018/11/21/what-is-web-2-0-response/)
