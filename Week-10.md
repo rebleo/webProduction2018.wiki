@@ -29,7 +29,7 @@
 
 ##### Student Work:
 * Sarah - [Blog](https://boux285.tumblr.com/post/180331363884/blog-5) - [Site](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week10/music.html)
-* James - [Blog](https://jthaney-medp285.tumblr.com/post/180333653382/blog-post-iv)
+* James - [Blog](https://jthaney-medp285.tumblr.com/post/180333653382/blog-post-iv),[Site](http://fmundergrad.hunter.cuny.edu/~thaneyj/js1/index.html)
 * Judy - [Blog](https://judy20182019.wordpress.com/2018/11/21/web-2-0/)
 * Monet - [Blog](https://monetmedp28500.wordpress.com)
 * Suhyeon - [Blog](https://ringo727.wordpress.com)
