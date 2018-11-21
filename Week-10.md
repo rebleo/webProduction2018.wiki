@@ -28,4 +28,4 @@
 * Create a **separate JS file** + add interactive JS to a web page you've already started making. Make at least one variable + one event listener. Post a link to your [code below](https://github.com/rebleo/webProduction2018/wiki/Week-10#student-work).
 
 ##### Student Work:
-*Monet- [monetmedp28500.wordpress.com] (Blog Post)
+*Monet-(monetmedp28500.wordpress.com)[Blog Post]
