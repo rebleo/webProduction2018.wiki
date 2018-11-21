@@ -35,3 +35,4 @@
 * Suhyeon - [Blog](https://ringo727.wordpress.com)
 * Misha - [Blog](https://thewanderer193240104.wordpress.com/2018/11/21/the-world-of-web-2-0/)
 * Jackson [Blog](https://jacksonvu.wordpress.com/2018/11/21/what-is-web-2-0-response/)
+* Jonny - [Blog](https://jonnysantoswebproduction.blogspot.com/2018/11/what-is-web-20.html)
