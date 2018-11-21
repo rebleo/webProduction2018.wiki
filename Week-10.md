@@ -33,6 +33,7 @@
 * Judy - [Blog](https://judy20182019.wordpress.com/2018/11/21/web-2-0/)
 * Monet - [Blog](https://monetmedp28500.wordpress.com)
 * Suhyeon - [Blog](https://ringo727.wordpress.com)-[Site](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/javascript/html.html)
-* Misha - [Blog](https://thewanderer193240104.wordpress.com/2018/11/21/the-world-of-web-2-0/)
+* Misha - [Blog](https://thewanderer193240104.wordpress.com/2018/11/21/the-world-of-web-2-0/) - [Site]
+(http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/responsive1/index.html)
 * Jackson [Blog](https://jacksonvu.wordpress.com/2018/11/21/what-is-web-2-0-response/)
 * Jonny - [Blog](https://jonnysantoswebproduction.blogspot.com/2018/11/what-is-web-20.html)
