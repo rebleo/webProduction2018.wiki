@@ -1,5 +1,5 @@
 ##### Week 13 - December 5
-* [Programmed](https://whitney.org/exhibitions/programmed) Discussion
+*
 
 
 ***
