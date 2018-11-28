@@ -1,2 +1,6 @@
 ##### Week 12 - November 28
-* [Programmed](https://whitney.org/exhibitions/programmed) Discussion
+* JS libraries
+* Review [p5.js](https://p5js.org/)
+* Arrays + For Loops in JS
+* Images, Video + the DOM in p5.js
+* Code Studio 💻🖥📸
