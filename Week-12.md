@@ -2,6 +2,7 @@
 * Discuss [HW](https://github.com/rebleo/webProduction2018/wiki/Week-10#student-work)
 * More JS
 * Beyond JQuery - [Neat JS Libraries](https://github.com/rebleo/webProduction2018/wiki/Week-11#neat-javascript-libraries)
+* Review: Prototyping for Mobile w/ Chrome + Local HTTP Server
 * Code Studio 💻🖥📸
 
 ##### Assignment:
