@@ -4,3 +4,7 @@
 * Arrays + For Loops in JS
 * Images, Video + the DOM in p5.js
 * Code Studio 💻🖥📸
+
+##### Resources
+
+##### Assignment
