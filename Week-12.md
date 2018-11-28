@@ -3,7 +3,8 @@
 * Beyond JQuery - [Neat JS Libraries](https://github.com/rebleo/webProduction2018/wiki/Week-11#neat-javascript-libraries)
 * Review: Prototyping for Mobile w/ Chrome + Local HTTP Server
 * More JS
-* Code Studio 💻🖥📸
+* Intro to Final
+* Code Studio 💻🖥📸 (???)
 
 ##### Assignment:
 * Create a 3 minute project proposal for your final project complete with slide deck. You should include the concept,  sitemaps + wireframe sketches, any libraries or pieces of code you intend to use and any other relevant information. 
