@@ -32,7 +32,7 @@
 * James - [Blog](https://jthaney-medp285.tumblr.com/post/180333653382/blog-post-iv),[Site](http://fmundergrad.hunter.cuny.edu/~thaneyj/js1/index.html)
 * Judy - [Blog](https://judy20182019.wordpress.com/2018/11/21/web-2-0/) - [awesome hack which is my site](http://fmundergrad.hunter.cuny.edu/~luj/self_portrait/week10.html)
 * Monet - [Blog](https://monetmedp28500.wordpress.com)
-* Suhyeon - [Blog](https://ringo727.wordpress.com)-[Site](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/javascript/html.html)
+* Suhyeon - [Blog](https://ringo727.wordpress.com)-[Site](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/javascript/html.html)-[P5.GUI](https://github.com/bitcraftlab/p5.gui)
 * Misha - [Blog](https://thewanderer193240104.wordpress.com/2018/11/21/the-world-of-web-2-0/) - [Site](http://fmundergrad.hunter.cuny.edu/~ranaa/medp285/responsive1/index.html)
 * Jackson [Blog](https://jacksonvu.wordpress.com/2018/11/21/what-is-web-2-0-response/)
 * Jonny - [Blog](https://jonnysantoswebproduction.blogspot.com/2018/11/what-is-web-20.html)
