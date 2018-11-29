@@ -8,7 +8,7 @@
 
 ##### Processing Org Stuff:
 * [Processing Foundation](https://processingfoundation.org/)
-* [Processing Language](https://processing.org/)
+* [Processing Language](https://processing.org/) - Java
 * [Processing Community Day, NYC - Feb. 9, 2019](http://processing.nyc/)
 
 ##### Assignment:
