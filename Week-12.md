@@ -6,5 +6,10 @@
 * Intro to Final
 * Code Studio 💻🖥📸 (???)
 
+##### Processing Org Stuff:
+* [Processing Foundation](https://processingfoundation.org/)
+* [Processing Language](https://processing.org/)
+[Processing Community Day, NYC - Feb. 9, 2019)[http://processing.nyc/]
+
 ##### Assignment:
 * Create a 3 minute project proposal for your final project complete with slide deck. You should include the concept,  sitemaps + wireframe sketches, any libraries or pieces of code you intend to use and any other relevant information. 
