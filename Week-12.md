@@ -4,7 +4,7 @@
 * Review: Prototyping for Mobile w/ Chrome + Local HTTP Server
 * More JS - Logic, Time + Objects
 * Intro to Final
-* Code Studio 💻🖥📸 (???)
+* Code Studio 💻🖥📸 
 
 ##### Processing Org Stuff:
 * [Processing Foundation](https://processingfoundation.org/)
