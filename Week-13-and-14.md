@@ -1,7 +1,7 @@
 ##### Week 13 - December 5
 ###### Final Project Proposals
 * Jackson - [My Proposal Thingy](https://docs.google.com/presentation/d/1wsVzJT5t_HxX11rD7-_6WuV9WOTv_wPXOorfbRIf3JU/edit?usp=sharing)
-* Student 2
+* Tabs - [Sketches for Final](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/SlideDeck.html)
 
 ##### Code Studio 💻🖥📸
 * Work on final projects
