@@ -13,3 +13,5 @@
 
 ##### Assignment:
 * Create a 3 minute project proposal for your final project complete with slide deck. You should include the concept,  sitemaps + wireframe sketches, any libraries or pieces of code you intend to use and any other relevant information. [Post a link](https://github.com/rebleo/webProduction2018/wiki/Week-13-and-14#week-13---december-5) to your slide deck in advance of class next week. 
+
+Naomi- [Proposal](https://naomimgarcia.blogspot.com/2018/12/web-hw.html)
