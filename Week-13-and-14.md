@@ -1,6 +1,6 @@
 ##### Week 13 - December 5
 ###### Final Project Proposals
-* Student 1
+* Jackson - [My Proposal Thingy](https://docs.google.com/presentation/d/1wsVzJT5t_HxX11rD7-_6WuV9WOTv_wPXOorfbRIf3JU/edit?usp=sharing)
 * Student 2
 
 ##### Code Studio 💻🖥📸
