@@ -3,6 +3,7 @@
 * Jackson - [My Proposal Thingy](https://docs.google.com/presentation/d/1wsVzJT5t_HxX11rD7-_6WuV9WOTv_wPXOorfbRIf3JU/edit?usp=sharing)
 * Tabs - [Sketches for Final](http://fmundergrad.hunter.cuny.edu/~merat/MEDP285/SlideDeck.html)
 * Monet- [Proposal/Concept](https://docs.google.com/presentation/d/1hxNecSaSbkRRTR-IG_OGSdHrwGEXtWGgPxvAqU_rWgk/edit?usp=sharing)
+* Sarah - [Proposal](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week11/datenight.html)
 
 ##### Code Studio 💻🖥📸
 * Work on final projects
