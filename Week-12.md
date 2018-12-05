@@ -20,4 +20,4 @@ Suhyeon- [Proposal](https://docs.google.com/presentation/d/1lHbC2pcqvMbEFEmU2cTf
 
 James - [Proposal](https://docs.google.com/presentation/d/1WI5tVY-ljegYBP7haZWENh1UubjmG-E0RNVX76KimdI/edit?usp=sharing)
 
-Amisha - [Proposal](https://docs.google.com/presentation/d/1g7BseGqOpEeldaeYNXa53wSg-IB4rat3IF7Ih9c9FB4/edit?usp=sharing)
+Misha - [Proposal](https://docs.google.com/presentation/d/1g7BseGqOpEeldaeYNXa53wSg-IB4rat3IF7Ih9c9FB4/edit?usp=sharing)
