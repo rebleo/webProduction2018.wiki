@@ -17,4 +17,5 @@
 Naomi- [Proposal](https://naomimgarcia.blogspot.com/2018/12/web-hw.html)
 
 Suhyeon- [Proposal](https://docs.google.com/presentation/d/1lHbC2pcqvMbEFEmU2cTftguC0_UXLJkM-cftSFGlO9A/edit?usp=sharing)
+
 James - [Proposal](https://docs.google.com/presentation/d/1WI5tVY-ljegYBP7haZWENh1UubjmG-E0RNVX76KimdI/edit?usp=sharing)
