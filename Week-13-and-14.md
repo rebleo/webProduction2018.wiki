@@ -5,6 +5,7 @@
 * Monet- [Proposal/Concept](https://docs.google.com/presentation/d/1hxNecSaSbkRRTR-IG_OGSdHrwGEXtWGgPxvAqU_rWgk/edit?usp=sharing)
 * Sarah - [Proposal](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/week11/datenight.html)
 * Jose - [Final Website Proposal](https://docs.google.com/presentation/d/1w7l_yLW0iLaSaV5NR_28VHJOTGrwM_k6xerZAhbZUa0/edit?usp=sharing)
+* Irving - [Website Proposal](https://docs.google.com/presentation/d/1h289cUe0otoAs0gN46DzbE51yUeAIcM9wjdNcDuRzdk/edit?usp=sharing)
 
 ##### Code Studio 💻🖥📸
 * Work on final projects
