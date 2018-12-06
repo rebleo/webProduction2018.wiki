@@ -10,7 +10,7 @@
 * Markus - [Proposal](https://docs.google.com/presentation/d/1o-fi4KFs0Zgtb7BWgK6ZVmBxYE5jOy6OHi1vOQEEI1M/edit?usp=sharing)
 
 ##### Assignment:
-* Post a question or programming problem you would like to talk about in class.
+* [Post](https://github.com/rebleo/webProduction2018/wiki/Week-13-and-14#assignment) a question or programming problem you would like to talk about in class.
 
 ##### Final Questions:
 *
