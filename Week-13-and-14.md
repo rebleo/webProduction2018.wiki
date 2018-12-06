@@ -7,7 +7,7 @@
 * Jose - [Final Website Proposal](https://docs.google.com/presentation/d/1w7l_yLW0iLaSaV5NR_28VHJOTGrwM_k6xerZAhbZUa0/edit?usp=sharing)
 * Irving - [Website Proposal](https://docs.google.com/presentation/d/1h289cUe0otoAs0gN46DzbE51yUeAIcM9wjdNcDuRzdk/edit?usp=sharing)
 * Matteo - [Final Proposal](https://docs.google.com/presentation/d/1OpZF1HVn2vh84LB1mEr_esMucXzzlsOJvPGiLa37pVw/edit?usp=sharing)
-* Markus - [Proposal] (https://docs.google.com/presentation/d/1o-fi4KFs0Zgtb7BWgK6ZVmBxYE5jOy6OHi1vOQEEI1M/edit?usp=sharing)
+* Markus - [Proposal](https://docs.google.com/presentation/d/1o-fi4KFs0Zgtb7BWgK6ZVmBxYE5jOy6OHi1vOQEEI1M/edit?usp=sharing)
 
 ##### Code Studio 💻🖥📸
 * Work on final projects
