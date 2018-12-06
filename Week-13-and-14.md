@@ -8,7 +8,11 @@
 * Irving - [Website Proposal](https://docs.google.com/presentation/d/1h289cUe0otoAs0gN46DzbE51yUeAIcM9wjdNcDuRzdk/edit?usp=sharing)
 * Matteo - [Final Proposal](https://docs.google.com/presentation/d/1OpZF1HVn2vh84LB1mEr_esMucXzzlsOJvPGiLa37pVw/edit?usp=sharing)
 * Markus - [Proposal](https://docs.google.com/presentation/d/1o-fi4KFs0Zgtb7BWgK6ZVmBxYE5jOy6OHi1vOQEEI1M/edit?usp=sharing)
-
+*Naomi- [Proposal](https://naomimgarcia.blogspot.com/2018/12/web-hw.html)
+* Suhyeon- [Proposal](https://docs.google.com/presentation/d/1lHbC2pcqvMbEFEmU2cTftguC0_UXLJkM-cftSFGlO9A/edit?usp=sharing)* * James - [Proposal](https://docs.google.com/presentation/d/1WI5tVY-ljegYBP7haZWENh1UubjmG-E0RNVX76KimdI/edit?usp=sharing)
+* Misha - [Proposal](https://docs.google.com/presentation/d/1g7BseGqOpEeldaeYNXa53wSg-IB4rat3IF7Ih9c9FB4/edit?usp=sharing)
+* John- [Proposal](https://docs.google.com/presentation/d/1wbdEJspBIrWS8PLEYkMpc1deWXeGQtWywkndmWDeqPo/edit?usp=sharing)
+* Jonny- [Proposal](https://docs.google.com/presentation/d/1-3PktJGgckOiwTc1Fmtp0cFOPc5fXKgWq8TRjhEh3Bc/edit?usp=sharing)
 ##### Assignment:
 * [Post](https://github.com/rebleo/webProduction2018/wiki/Week-13-and-14#assignment) a question or programming problem you would like to talk about in class.
 
