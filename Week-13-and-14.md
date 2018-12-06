@@ -13,6 +13,7 @@
 * Misha - [Proposal](https://docs.google.com/presentation/d/1g7BseGqOpEeldaeYNXa53wSg-IB4rat3IF7Ih9c9FB4/edit?usp=sharing)
 * John- [Proposal](https://docs.google.com/presentation/d/1wbdEJspBIrWS8PLEYkMpc1deWXeGQtWywkndmWDeqPo/edit?usp=sharing)
 * Jonny- [Proposal](https://docs.google.com/presentation/d/1-3PktJGgckOiwTc1Fmtp0cFOPc5fXKgWq8TRjhEh3Bc/edit?usp=sharing)
+* Judy - [Proposal](https://docs.google.com/presentation/d/1uh3ZhnnxV34xo0A2Wx0EH98sw5nhbyC1APGPyX_8QQE/edit?usp=sharing)
 ##### Assignment:
 * [Post](https://github.com/rebleo/webProduction2018/wiki/Week-13-and-14#assignment) a question or programming problem you would like to talk about in class.
 
