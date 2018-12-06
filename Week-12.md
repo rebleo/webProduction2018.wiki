@@ -23,3 +23,5 @@ James - [Proposal](https://docs.google.com/presentation/d/1WI5tVY-ljegYBP7haZWEN
 Misha - [Proposal](https://docs.google.com/presentation/d/1g7BseGqOpEeldaeYNXa53wSg-IB4rat3IF7Ih9c9FB4/edit?usp=sharing)
 
 John- [Proposal](https://docs.google.com/presentation/d/1wbdEJspBIrWS8PLEYkMpc1deWXeGQtWywkndmWDeqPo/edit?usp=sharing)
+
+Jonny- [Proposal](https://docs.google.com/presentation/d/1-3PktJGgckOiwTc1Fmtp0cFOPc5fXKgWq8TRjhEh3Bc/edit?usp=sharing)
