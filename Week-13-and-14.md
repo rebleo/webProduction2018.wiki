@@ -9,9 +9,13 @@
 * Matteo - [Final Proposal](https://docs.google.com/presentation/d/1OpZF1HVn2vh84LB1mEr_esMucXzzlsOJvPGiLa37pVw/edit?usp=sharing)
 * Markus - [Proposal](https://docs.google.com/presentation/d/1o-fi4KFs0Zgtb7BWgK6ZVmBxYE5jOy6OHi1vOQEEI1M/edit?usp=sharing)
 
-##### Code Studio 💻🖥📸
-* Work on final projects
+##### Assignment:
+* Post a question or programming problem you would like to talk about in class.
 
+##### Final Questions:
+*
+*
+*
 ***
 
 ##### Week 14 - December 12
