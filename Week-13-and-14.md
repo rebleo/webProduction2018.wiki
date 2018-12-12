@@ -19,7 +19,7 @@
 * [Post](https://github.com/rebleo/webProduction2018/wiki/Week-13-and-14#assignment) a question or programming problem you would like to talk about in class.
 
 ##### Final Questions:
-*
+* Jackson's Question: Does JS run in the order I write it or does it run all at once? I put 3 console.log() between my functions to see if they're working since they aren't; all 3 show up in my console but the functions inbetween them don't seem to work.
 *
 *
 ***
