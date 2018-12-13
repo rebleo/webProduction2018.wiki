@@ -21,8 +21,8 @@
 
 ##### Final Questions:
 * Jackson's Question: Does JS run in the order I write it or does it run all at once? I put 3 console.log() between my functions to see if they're working since they aren't; all 3 show up in my console but the functions inbetween them don't seem to work.
-* 
-* 
+  * Jackson - this is an excellent question. JavaScript - unlike other languages - is asynchronous. [Here is a chapter about all this](https://eloquentjavascript.net/11_async.html)
+
 ***
 
 ##### Week 14 - December 12
