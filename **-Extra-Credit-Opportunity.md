@@ -4,5 +4,5 @@ Go to the Whitney Museum of American Art + see the exhibition [Programmed: Rules
 I am told the Whitney is free for CUNY Students! Also they have "pay-what-you-wish" (maybe a dime?) admission on Friday evenings after 7.  [This is sick](https://www.journalism.cuny.edu/2017/02/cuny-id-provides-a-free-pass-to-many-nyc-cultural-institutions/)
 
 ##### Student Whitney Trips:
-* 
+* Judy Lu [Extra Credit](https://judy20182019.wordpress.com/2018/12/19/programmed-rules-codes-and-choreographies-in-art-1965-2018/)
 * 
