@@ -1,6 +1,6 @@
 #### Final Critique December 19
 ##### [Final Project Prompt](https://github.com/rebleo/webProduction2018/blob/master/week12/Final.pdf)
 * Irving Monroy- [Final Website](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/final/homepage.html)
-* Suhyeon Park- [Final Project] *Use Chrome (http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/285_final_project/index.html)
+* Suhyeon Park- [Final Project] (http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/285_final_project/index.html) open in Chrome
 *
 *
