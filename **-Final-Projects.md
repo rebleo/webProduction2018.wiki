@@ -2,5 +2,5 @@
 ##### [Final Project Prompt](https://github.com/rebleo/webProduction2018/blob/master/week12/Final.pdf)
 * Irving Monroy- [Final Website](http://fmundergrad.hunter.cuny.edu/~monroyi/medp285/final/homepage.html)
 * Suhyeon Park- [Final Project](http://fmundergrad.hunter.cuny.edu/~parks/MEDP285/285_final_project/index.html) open in Chrome
-*
+*Judy Lu- [Finial Website](http://fmundergrad.hunter.cuny.edu/~luj/webpro_f/loading.html)
 *
