@@ -5,4 +5,4 @@ I am told the Whitney is free for CUNY Students! Also they have "pay-what-you-wi
 
 ##### Student Whitney Trips:
 * Judy Lu [Extra Credit](https://judy20182019.wordpress.com/2018/12/19/programmed-rules-codes-and-choreographies-in-art-1965-2018/)
-* 
+* Matteo Mule [Extra Credit](https://matteosjournal.wordpress.com/2018/12/19/extra-credit/)
