@@ -8,4 +8,4 @@
 * Jonny Santos - [Final Website](http://fmundergrad.hunter.cuny.edu/~santosj/final_project/homepage.html)
 * Sarah Bouzine - [Final Website](http://fmundergrad.hunter.cuny.edu/~bouzines/medp285/final/loading/index.html)
 * Markus Martinez- [Kinda Final Website](http://fmundergrad.hunter.cuny.edu/~martinezm/final/navy.html)
-* Naomi Garcia - [Final Website](http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html)
+* Jackson [Final](fmundergrad.hunter.cuny.edu/~vuj/final) 
