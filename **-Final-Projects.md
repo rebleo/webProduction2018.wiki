@@ -11,3 +11,4 @@
 * Jackson [Final](fmundergrad.hunter.cuny.edu/~vuj/final) 
 * Naomi Garcia - [Final Website](http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html)
 * Matteo Mule - [Final Website](http://fmundergrad.hunter.cuny.edu/~mulem/websites/FinalHomepage.html)
+* James Thaney -   [Final Website](http://fmundergrad.hunter.cuny.edu/~thaneyj/carolcounter/index.html)
