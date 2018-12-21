@@ -12,3 +12,4 @@
 * Naomi Garcia - [Final Website](http://fmundergrad.hunter.cuny.edu/~garcianm/Medp285/index.html)
 * Matteo Mule - [Final Website](http://fmundergrad.hunter.cuny.edu/~mulem/websites/FinalHomepage.html)
 * James Thaney -   [Final Website](http://fmundergrad.hunter.cuny.edu/~thaneyj/carolcounter/index.html)
+* Monet Hicks - [Final Website](http://fmundergrad.hunter.cuny.edu/~hicksm/finalcode/homepage/index.html)
